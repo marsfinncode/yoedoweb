@@ -178,7 +178,8 @@ Keep visualFindings to 2-3 clear sentences, riskFactors to 2-3 short bullets, im
     });
   } catch (err) {
     console.error("[vlm-analyze] error:", err);
-    return res.status(err.status && err.status >= 400 && err.status < 600 ? err.status : 500).json({
+    const httpStatus = err.status === 429 ? 429 : 502;
+    return res.status(httpStatus).json({
       ok: false,
       error: err.message || "VLM analysis failed."
     });

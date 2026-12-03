@@ -1,10 +1,10 @@
 /**
  * Zero-dependency Gemini REST API helper + basic protection for Vercel Serverless Functions.
- * Uses Google Gemini Free Tier (gemini-2.5-flash with automatic fallback to gemini-2.5-flash-lite).
+ * Uses Google Gemini Free Tier (gemini-3.5-flash-lite with automatic fallback to gemini-3.6-flash).
  */
 
-const PRIMARY_MODEL = process.env.GEMINI_MODEL || "gemini-2.5-flash";
-const FALLBACK_MODEL = process.env.GEMINI_FALLBACK_MODEL || "gemini-2.5-flash-lite";
+const PRIMARY_MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
+const FALLBACK_MODEL = process.env.GEMINI_FALLBACK_MODEL || "gemini-3.6-flash";
 
 // Lightweight in-memory rate limit (per serverless warm instance)
 const RATE_WINDOW_MS = 5 * 60 * 1000; // 5 minutes

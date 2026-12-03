@@ -154,7 +154,8 @@ ${kbText}`;
     });
   } catch (err) {
     console.error("[vlm-chat] error:", err);
-    return res.status(err.status && err.status >= 400 && err.status < 600 ? err.status : 500).json({
+    const httpStatus = err.status === 429 ? 429 : 502;
+    return res.status(httpStatus).json({
       ok: false,
       error: err.message || "VLM chat failed."
     });
