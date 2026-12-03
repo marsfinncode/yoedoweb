@@ -216,6 +216,14 @@
                 radial-gradient(ellipse 55% 45% at 88% 20%, rgba(217, 119, 6, 0.04), transparent 70%);
         }
 
+        .roadmap-slide-bg {
+            background-color: #218766;
+            background-image:
+                radial-gradient(ellipse 52% 85% at 4% 72%, rgba(166, 224, 96, 0.62), rgba(140, 208, 92, 0.24) 45%, transparent 75%),
+                radial-gradient(circle 420px at 94% 12%, rgba(134, 239, 172, 0.2), transparent 65%),
+                linear-gradient(135deg, #1d7c5d 0%, #278e6b 52%, #208261 100%);
+        }
+
         @keyframes heroEnter {
             from {
                 opacity: 0;
@@ -334,7 +342,7 @@
 
     <!-- Hero Section -->
     <section class="border-b border-[#DFE7E1] minimal-hero-bg">
-        <div class="max-w-5xl mx-auto px-5 sm:px-6 py-14 lg:py-20">
+        <div class="max-w-5xl mx-auto px-5 sm:px-6 py-10 lg:py-14">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
 
                 <!-- Left Content -->
@@ -396,9 +404,25 @@
                             <span data-i18n="check3">ฟรี ไม่มีโฆษณา</span>
                         </span>
                     </div>
-                    <p data-i18n="heroCollab" class="text-xs text-stone-500 mt-3.5">
-                        ความร่วมมือระหว่างมหาวิทยาลัยบูรพากับโรงเรียนมหิดลวิทยานุสรณ์
-                    </p>
+                    <div class="mt-4 flex flex-col items-center lg:items-start gap-2">
+                        <div class="flex items-center gap-3.5">
+                            <a href="https://www.buu.ac.th/" target="_blank" rel="noopener noreferrer"
+                                aria-label="มหาวิทยาลัยบูรพา (Burapha University)" title="มหาวิทยาลัยบูรพา"
+                                class="inline-block transition-transform hover:scale-105">
+                                <img src="./assets/logo-buu.png" alt="มหาวิทยาลัยบูรพา (Burapha University)"
+                                    class="h-11 sm:h-12 w-auto object-contain">
+                            </a>
+                            <a href="https://www.mwit.ac.th/" target="_blank" rel="noopener noreferrer"
+                                aria-label="โรงเรียนมหิดลวิทยานุสรณ์ (Mahidol Wittayanusorn School)" title="โรงเรียนมหิดลวิทยานุสรณ์"
+                                class="inline-block transition-transform hover:scale-105">
+                                <img src="./assets/logo-mwit.png" alt="โรงเรียนมหิดลวิทยานุสรณ์ (Mahidol Wittayanusorn School)"
+                                    class="h-11 sm:h-12 w-auto object-contain">
+                            </a>
+                        </div>
+                        <p data-i18n="heroCollab" class="text-xs text-stone-500">
+                            ความร่วมมือระหว่างมหาวิทยาลัยบูรพากับโรงเรียนมหิดลวิทยานุสรณ์
+                        </p>
+                    </div>
                 </div>
 
                 <!-- Right Real App UI Showcase -->
@@ -479,8 +503,8 @@
     </section>
 
     <!-- What YOEDO Helps With -->
-    <section id="features" class="max-w-5xl mx-auto px-5 sm:px-6 py-16 sm:py-20">
-        <div class="max-w-xl mb-10 reveal">
+    <section id="features" class="max-w-5xl mx-auto px-5 sm:px-6 py-10 sm:py-12">
+        <div class="max-w-xl mb-6 reveal">
             <h2 data-i18n="featuresTitle" class="text-2xl sm:text-3xl font-bold text-stone-900 leading-[1.4] mb-3">
                 แอปนี้ช่วยชาวสวนทุเรียนเรื่องอะไรบ้าง
             </h2>
@@ -525,9 +549,9 @@
     </section>
 
     <!-- How It Works -->
-    <section id="how-it-works" class="bg-[#ECF2EE]/75 border-y border-[#DFE7E1] py-16 sm:py-20">
+    <section id="how-it-works" class="bg-[#ECF2EE]/75 border-y border-[#DFE7E1] py-10 sm:py-12">
         <div class="max-w-5xl mx-auto px-5 sm:px-6">
-            <div class="max-w-xl mb-10 reveal">
+            <div class="max-w-xl mb-6 reveal">
                 <h2 data-i18n="howTitle" class="text-2xl sm:text-3xl font-bold text-stone-900 leading-[1.4] mb-3">
                     เริ่มต้นใช้งานง่ายๆ ใน 3 ขั้นตอน
                 </h2>
@@ -572,8 +596,8 @@
     </section>
 
     <!-- Supported Diseases Section -->
-    <section id="diseases" class="max-w-5xl mx-auto px-5 sm:px-6 py-16 sm:py-20">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 reveal">
+    <section id="diseases" class="max-w-5xl mx-auto px-5 sm:px-6 py-10 sm:py-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6 reveal">
             <div class="max-w-2xl">
                 <h2 data-i18n="diseasesTitle" class="text-2xl sm:text-3xl font-bold text-stone-900 leading-[1.4] mb-3">
                     โรคใบทุเรียนที่พบบ่อยและวิธีสังเกตอาการ
@@ -706,7 +730,7 @@
     </section>
 
     <!-- Origin / Team Section (Warm & Understated) -->
-    <section id="research" class="bg-[#ECF2EE]/75 border-y border-[#DFE7E1] py-14 sm:py-16">
+    <section id="research" class="bg-[#ECF2EE]/75 border-y border-[#DFE7E1] py-10 sm:py-12">
         <div class="max-w-5xl mx-auto px-5 sm:px-6">
             <div class="reveal bg-white/95 rounded-3xl p-6 sm:p-9 border border-[#DFE7E1] shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div class="lg:col-span-7">
@@ -752,9 +776,64 @@
         </div>
     </section>
 
+    <!-- Future Work / Roadmap Teaser (Full-Width Emerald Band) -->
+    <section id="roadmap" class="roadmap-slide-bg border-y border-emerald-900/20 py-10 sm:py-12 relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-5 sm:px-6 relative z-10">
+            <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+                <div class="max-w-2xl">
+                    <span data-i18n="rmBadge" class="inline-block text-xs font-semibold text-white bg-white/15 border border-white/25 backdrop-blur-sm px-3 py-1 rounded-full mb-3">
+                        แผนการพัฒนาในอนาคต • Future Work
+                    </span>
+                    <h2 data-i18n="rmTitle" class="text-2xl sm:text-3xl font-bold text-white leading-[1.4]">
+                        ก้าวต่อไปของ YOEDO (3 เฟสการพัฒนา)
+                    </h2>
+                </div>
+                <a href="/how-it-works#future-work" data-i18n="rmCta"
+                    class="inline-flex items-center gap-1 text-xs font-semibold text-yoedo-800 hover:text-yoedo-900 bg-white/95 hover:bg-white border border-white/70 px-3.5 py-1.5 rounded-full shadow-sm transition shrink-0 self-start md:self-auto">
+                    เรียนรู้เพิ่มเติม →
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <a href="/how-it-works#future-work" class="reveal block bg-white/95 hover:bg-white rounded-2xl p-5 border border-white/50 shadow-sm hover:-translate-y-0.5 hover:shadow-md transition-all duration-300" data-delay="0">
+                    <div class="flex items-center justify-between gap-2 mb-2.5">
+                        <span class="text-xs font-bold text-stone-400">PHASE 01</span>
+                        <span data-i18n="rmS1" class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-semibold">เสร็จแล้ว • v1.0.0</span>
+                    </div>
+                    <h3 data-i18n="rmT1" class="font-bold text-stone-900 text-base mb-1.5">Offline &amp; Realtime Detection</h3>
+                    <p data-i18n="rmD1" class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                        ตรวจจับโรคใบทุเรียนผ่านกล้องแบบออฟไลน์เรียลไทม์ นำเสนอในงาน AMM 2026 ณ ม.ขอนแก่น
+                    </p>
+                </a>
+
+                <a href="/how-it-works#future-work" class="reveal block bg-white rounded-2xl p-5 border-2 border-emerald-200 shadow-md hover:-translate-y-0.5 hover:shadow-lg transition-all duration-300" data-delay="70">
+                    <div class="flex items-center justify-between gap-2 mb-2.5">
+                        <span class="text-xs font-bold text-yoedo-700">PHASE 02</span>
+                        <span data-i18n="rmS2" class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-[11px] font-semibold">กำลังพัฒนา</span>
+                    </div>
+                    <h3 data-i18n="rmT2" class="font-bold text-stone-900 text-base mb-1.5">Stats &amp; VLM Chatbot</h3>
+                    <p data-i18n="rmD2" class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                        แสดงผลสถิติสุขภาพต้นควบคู่แชทบอท VLM ถามตอบแนวทางดูแล นำเสนอตาม Preprint งาน TJ-SIF 2026
+                    </p>
+                </a>
+
+                <a href="/how-it-works#future-work" class="reveal block bg-white/95 hover:bg-white rounded-2xl p-5 border border-white/50 shadow-sm hover:-translate-y-0.5 hover:shadow-md transition-all duration-300" data-delay="140">
+                    <div class="flex items-center justify-between gap-2 mb-2.5">
+                        <span class="text-xs font-bold text-stone-400">PHASE 03</span>
+                        <span data-i18n="rmS3" class="px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-700 border border-sky-200 text-[11px] font-semibold">อนาคต</span>
+                    </div>
+                    <h3 data-i18n="rmT3" class="font-bold text-stone-900 text-base mb-1.5">Drone Smart Farming</h3>
+                    <p data-i18n="rmD3" class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                        วิเคราะห์ภาพและคลิปวิดีโอจากโดรนด้วย YOLO-OBB เพื่อทำเกษตรอัจฉริยะและดูแลเฉพาะจุดทั้งแปลง
+                    </p>
+                </a>
+            </div>
+        </div>
+    </section>
+
     <!-- FAQ Section -->
-    <section id="faq" class="max-w-3xl mx-auto px-5 sm:px-6 py-16 sm:py-20">
-        <div class="text-center mb-10 reveal">
+    <section id="faq" class="max-w-3xl mx-auto px-5 sm:px-6 py-10 sm:py-12">
+        <div class="text-center mb-6 reveal">
             <h2 data-i18n="faqTitle" class="text-2xl sm:text-3xl font-bold text-stone-900">คำถามที่พบบ่อย</h2>
         </div>
 
@@ -812,8 +891,8 @@
     </section>
 
     <!-- Calm Bottom Download Card -->
-    <section class="max-w-5xl mx-auto px-5 sm:px-6 pb-16">
-        <div class="reveal rounded-3xl bg-gradient-to-br from-[#EAF5EF] via-[#F2F8F4] to-[#E6F3EC] border border-[#C8E3D4] p-8 sm:p-10">
+    <section class="max-w-5xl mx-auto px-5 sm:px-6 pb-10">
+        <div class="reveal rounded-3xl bg-gradient-to-br from-[#EAF5EF] via-[#F2F8F4] to-[#E6F3EC] border border-[#C8E3D4] p-6 sm:p-8">
             <div class="flex flex-col md:flex-row items-center justify-between gap-7 text-center md:text-left">
                 <div class="flex flex-col sm:flex-row items-center gap-5">
                     <img src="./assets/yoedo-logo.png" alt="YOEDO Durian Leaf Scanner"
@@ -841,7 +920,7 @@
     <!-- Footer -->
     <footer class="border-t border-[#DFE7E1] bg-white/90">
         <div
-            class="max-w-5xl mx-auto px-5 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
+            class="max-w-5xl mx-auto px-5 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
             <div class="flex items-center gap-2.5">
                 <img src="./assets/cateatmars-logo.jpg" alt="cateatmars.dev" class="w-7 h-7 rounded-lg object-cover shadow-sm">
                 <span>© 2026 cateatmars.dev • Open source under Apache-2.0 License.</span>
@@ -868,6 +947,7 @@
                 brandSub: 'สแกนโรคใบทุเรียน',
                 navFeatures: 'ช่วยอะไรได้บ้าง',
                 navHow: 'วิธีใช้งาน',
+                navHowWorks: 'ทำงานอย่างไร',
                 navHowWorks: 'โมเดลทำงานอย่างไร',
                 navDiseases: 'โรคที่ตรวจได้',
                 navDiseaseGuide: 'คู่มือโรคใบทุเรียน',
@@ -939,6 +1019,18 @@
                 originPaper: 'บทความวิจัย (ResearchGate)',
                 originPhotoLabel: 'นำเสนอผลงานเวที ITC-CSCC 2026',
                 originPhotoLink: 'ดูทั้งหมด →',
+                rmBadge: 'แผนการพัฒนาในอนาคต • Future Work',
+                rmTitle: 'ก้าวต่อไปของ YOEDO (3 เฟสการพัฒนา)',
+                rmCta: 'เรียนรู้เพิ่มเติม →',
+                rmS1: 'เสร็จแล้ว • v1.0.0',
+                rmT1: 'Offline & Realtime Detection',
+                rmD1: 'ตรวจจับโรคใบทุเรียนผ่านกล้องแบบออฟไลน์เรียลไทม์ นำเสนอในงาน AMM 2026 ณ ม.ขอนแก่น',
+                rmS2: 'กำลังพัฒนา',
+                rmT2: 'Stats & VLM Chatbot',
+                rmD2: 'แสดงผลสถิติสุขภาพต้นควบคู่แชทบอท VLM ถามตอบแนวทางดูแล นำเสนอตาม Preprint งาน TJ-SIF 2026',
+                rmS3: 'อนาคต',
+                rmT3: 'Drone Smart Farming',
+                rmD3: 'วิเคราะห์ภาพและคลิปวิดีโอจากโดรนด้วย YOLO-OBB เพื่อทำเกษตรอัจฉริยะและดูแลเฉพาะจุดทั้งแปลง',
                 faqTitle: 'คำถามที่พบบ่อย',
                 q1: 'เดินเข้าสวนลึกไม่มีสัญญาณเน็ต แอปยังใช้งานได้ไหม?',
                 a1: 'ใช้งานได้เต็มรูปแบบครับ เพราะระบบตรวจโรคทำงานอยู่ในมือถือเครื่องนั้นเลย ไม่ต้องส่งรูปขึ้นอินเทอร์เน็ต จึงใช้ได้แม้ปิดเน็ตหรือไม่มีสัญญาณมือถือ',
@@ -1029,6 +1121,18 @@
                 originPaper: 'Research Paper (ResearchGate)',
                 originPhotoLabel: 'Presented at ITC-CSCC 2026',
                 originPhotoLink: 'View Story →',
+                rmBadge: 'Future Work • Roadmap',
+                rmTitle: 'What’s Next for YOEDO (3 Phases)',
+                rmCta: 'Learn more →',
+                rmS1: 'Completed • v1.0.0',
+                rmT1: 'Offline & Realtime Detection',
+                rmD1: '100% offline real-time camera detection on Android, presented at AMM 2026 (Khon Kaen University).',
+                rmS2: 'In Progress',
+                rmT2: 'Stats & VLM Chatbot',
+                rmD2: 'Whole-tree statistics visualization paired with a VLM chatbot for orchard advice (TJ-SIF 2026 Preprint).',
+                rmS3: 'Planned',
+                rmT3: 'Drone Smart Farming',
+                rmD3: 'Automated aerial drone footage analysis with YOLO-OBB for orchard-scale precision smart farming.',
                 faqTitle: 'Frequently Asked Questions',
                 q1: 'Can I still use the app deep inside an orchard with no internet?',
                 a1: 'Yes. All AI processing runs locally on your phone, so you can scan leaves and browse the disease database without mobile data or Wi-Fi.',

@@ -116,6 +116,14 @@
                 radial-gradient(ellipse 50% 45% at 88% 20%, rgba(217, 119, 6, 0.035), transparent 70%);
         }
 
+        .roadmap-slide-bg {
+            background-color: #218766;
+            background-image:
+                radial-gradient(ellipse 52% 85% at 4% 72%, rgba(166, 224, 96, 0.62), rgba(140, 208, 92, 0.24) 45%, transparent 75%),
+                radial-gradient(circle 420px at 94% 12%, rgba(134, 239, 172, 0.2), transparent 65%),
+                linear-gradient(135deg, #1d7c5d 0%, #278e6b 52%, #208261 100%);
+        }
+
         @keyframes heroEnter {
             from {
                 opacity: 0;
@@ -234,7 +242,7 @@
 
     <!-- Header -->
     <section class="border-b border-[#DFE7E1] minimal-hero-bg">
-        <div class="max-w-4xl mx-auto px-5 sm:px-6 pt-12 pb-14 hero-enter">
+        <div class="max-w-4xl mx-auto px-5 sm:px-6 pt-8 pb-10 hero-enter">
             <span data-i18n="heroBadge" class="inline-block text-xs font-semibold text-yoedo-700 bg-yoedo-100/80 px-3 py-1 rounded-full mb-4">
                 เบื้องหลังการทำงานและการทดลองโมเดล
             </span>
@@ -255,7 +263,8 @@
         </div>
     </section>
 
-    <main class="max-w-5xl mx-auto px-5 sm:px-6 py-14 sm:py-16 space-y-16">
+    <main>
+        <div class="max-w-5xl mx-auto px-5 sm:px-6 py-10 sm:py-12 space-y-7">
 
         <!-- Pipeline Overview (4 Stages) -->
         <section class="reveal space-y-6">
@@ -304,7 +313,7 @@
         </section>
 
         <!-- Section 1: Why YOLO-OBB vs Standard Bounding Box -->
-        <section class="reveal grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pt-10 border-t border-[#DFE7E1]">
+        <section class="reveal grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pt-7 border-t border-[#DFE7E1]">
             <div class="lg:col-span-6 space-y-3">
                 <span data-i18n="obbBadge" class="text-xs font-semibold text-yoedo-700 bg-yoedo-100/80 px-3 py-1 rounded-full">
                     แนวคิดสำคัญ • Oriented Bounding Box (OBB)
@@ -513,9 +522,318 @@
                 </p>
             </div>
         </section>
+        </div>
+
+        <!-- Future Work & 3-Phase Interactive Roadmap (Full-Width Section) -->
+        <section id="future-work" class="scroll-mt-20 roadmap-slide-bg border-y border-emerald-900/20 py-10 sm:py-12 relative overflow-hidden">
+            <div class="max-w-5xl mx-auto px-5 sm:px-6 space-y-7 relative z-10">
+            <div class="reveal max-w-3xl">
+                <span data-i18n="fwBadge" class="inline-block text-xs font-semibold text-white bg-white/15 border border-white/25 backdrop-blur-sm px-3 py-1 rounded-full mb-3">
+                    แผนการพัฒนาในอนาคต • Future Work
+                </span>
+                <h2 data-i18n="fwTitle" class="text-2xl sm:text-3xl font-bold text-white leading-[1.4] mb-2">
+                    แผนการพัฒนา YOEDO 3 เฟส (Interactive Roadmap)
+                </h2>
+                <p data-i18n="fwSubtitle" class="text-sm sm:text-base text-emerald-50/90 leading-relaxed">
+                    กดเลือกแต่ละเฟสด้านล่างเพื่อดูความคืบหน้า เวทีวิชาการ ทดลองแชทบอท VLM จำลอง และรับชมตัวอย่างการวิเคราะห์คลิปโดรนจริง
+                </p>
+            </div>
+
+            <!-- Interactive 3-Phase Selector Tabs -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 relative z-10" role="tablist" aria-label="YOEDO Development Phases">
+                <!-- Phase 1 Tab -->
+                <button type="button" role="tab" aria-selected="false" data-phase="1"
+                    class="phase-tab text-left rounded-2xl p-4 sm:p-5 border border-white/35 bg-white/85 hover:bg-white transition-all duration-200">
+                    <div class="flex items-center justify-between gap-2 mb-2">
+                        <span class="text-xs font-bold text-stone-500">PHASE 01</span>
+                        <span data-i18n="fwStatus1" class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-semibold">เสร็จแล้ว • v1.0.0</span>
+                    </div>
+                    <div data-i18n="fwTab1Title" class="font-bold text-stone-900 text-sm sm:text-base mb-1">
+                        Offline &amp; Realtime Camera Detection
+                    </div>
+                    <p data-i18n="fwTab1Sub" class="text-xs text-stone-600">
+                        สแกนกล้องออฟไลน์ • นำเสนอในงาน AMM 2026
+                    </p>
+                </button>
+
+                <!-- Phase 2 Tab (Active by Default) -->
+                <button type="button" role="tab" aria-selected="true" data-phase="2"
+                    class="phase-tab text-left rounded-2xl p-4 sm:p-5 border-2 border-white bg-white shadow-lg ring-2 ring-emerald-200/60 transition-all duration-200">
+                    <div class="flex items-center justify-between gap-2 mb-2">
+                        <span class="text-xs font-bold text-yoedo-700">PHASE 02</span>
+                        <span data-i18n="fwStatus2" class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-[11px] font-semibold">กำลังพัฒนา</span>
+                    </div>
+                    <div data-i18n="fwTab2Title" class="font-bold text-stone-900 text-sm sm:text-base mb-1">
+                        Stats &amp; Disease Analysis via VLM
+                    </div>
+                    <p data-i18n="fwTab2Sub" class="text-xs text-stone-600">
+                        กราฟสถิติ + แชทบอท VLM • Preprint งาน TJ-SIF 2026
+                    </p>
+                </button>
+
+                <!-- Phase 3 Tab -->
+                <button type="button" role="tab" aria-selected="false" data-phase="3"
+                    class="phase-tab text-left rounded-2xl p-4 sm:p-5 border border-white/35 bg-white/85 hover:bg-white transition-all duration-200">
+                    <div class="flex items-center justify-between gap-2 mb-2">
+                        <span class="text-xs font-bold text-stone-500">PHASE 03</span>
+                        <span data-i18n="fwStatus3" class="px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-700 border border-sky-200 text-[11px] font-semibold">อนาคต</span>
+                    </div>
+                    <div data-i18n="fwTab3Title" class="font-bold text-stone-900 text-sm sm:text-base mb-1">
+                        Drone Footage Smart Farming
+                    </div>
+                    <p data-i18n="fwTab3Sub" class="text-xs text-stone-600">
+                        วิเคราะห์คลิปโดรนอัตโนมัติทั่วแปลงทุเรียน
+                    </p>
+                </button>
+            </div>
+
+            <!-- Phase Detail Panels -->
+            <div class="relative z-10 bg-white rounded-3xl border border-white/60 shadow-md p-6 sm:p-8">
+
+                <!-- PANEL 1: Offline & Realtime Detection -->
+                <div id="phasePanel1" class="phase-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-5">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-semibold" data-i18n="fwStatus1">เสร็จแล้ว • v1.0.0</span>
+                            <span class="text-xs text-stone-400 font-medium">Phase 1 / 3</span>
+                        </div>
+                        <h3 data-i18n="fwP1Heading" class="text-xl sm:text-2xl font-bold text-stone-900 leading-[1.4]">
+                            เฟส 1: ระบบตรวจจับโรคผ่านกล้องแบบออฟไลน์และเรียลไทม์
+                        </h3>
+                        <p data-i18n="fwP1Desc" class="text-sm sm:text-base text-stone-600 leading-[1.85]">
+                            พัฒนาสำเร็จและเปิดให้เกษตรกรใช้งานจริงแล้วในแอป YOEDO เวอร์ชัน 1.0.0 บน Google Play Store โดยใช้โมเดล YOLO26-OBB แปลงเป็น TensorFlow Lite เพื่อตรวจจับใบทุเรียนทั้ง 7 ประเภทได้ทันทีบนสมาร์ตโฟนแม้ไม่มีอินเทอร์เน็ต
+                        </p>
+
+                        <ul class="space-y-2 text-xs sm:text-sm text-stone-600">
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-yoedo-600 font-bold">✓</span>
+                                <span data-i18n="fwP1B1">รันโมเดล YOLO-OBB แบบ Quantized บนเครื่อง 100% ไม่ต้องใช้อินเทอร์เน็ต</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-yoedo-600 font-bold">✓</span>
+                                <span data-i18n="fwP1B2">ครอบคลุม 5 โรคใบทุเรียนหลัก + ใบปกติ + อาการอื่นๆ พร้อมคู่มือดูแลอ้างอิง DOA/DOAE</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-yoedo-600 font-bold">✓</span>
+                                <span data-i18n="fwP1B3">นำเสนอผลงานวิชาการในงานประชุม The 30th Annual Meeting in Mathematics (AMM 2026) ณ มหาวิทยาลัยขอนแก่น</span>
+                            </li>
+                        </ul>
+
+                        <!-- AMM 2026 Conference Card -->
+                        <div class="flex flex-col sm:flex-row items-center gap-4 bg-[#F7FAF8] border border-[#E2E8E3] rounded-2xl p-4">
+                            <div class="bg-white rounded-xl p-2 border border-[#EAEFEA] shrink-0">
+                                <img src="./assets/logo-amm2026.jpg" alt="AMM 30th CNA 2026 Khon Kaen University Logo"
+                                    class="h-14 w-auto object-contain">
+                            </div>
+                            <div class="text-center sm:text-left flex-1 space-y-2">
+                                <div>
+                                    <div data-i18n="fwAmmTitle" class="font-bold text-stone-900 text-sm">The 30th Annual Meeting in Mathematics (AMM 2026)</div>
+                                    <p data-i18n="fwAmmSub" class="text-xs text-stone-600 mt-0.5">
+                                        นำเสนอผลงานเฟส 1 ณ มหาวิทยาลัยขอนแก่น (Khon Kaen University)
+                                    </p>
+                                </div>
+                                <a href="https://www.researchgate.net/publication/416823038_Durian_Leaf_Disease_Detection_Using_CNNs_with_Oriented_Bounding_Boxes_on_Drone-Simulated_Imagery"
+                                    target="_blank" rel="noopener noreferrer" data-i18n="fwAmmBtn"
+                                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-yoedo-600 hover:bg-yoedo-700 text-white text-xs font-semibold shadow-sm transition">
+                                    อ่านบทความวิจัย AMM 2026 (ResearchGate) ↗
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 flex flex-col items-center">
+                        <div class="w-full max-w-[235px] bg-stone-900 rounded-[2.2rem] p-2.5 shadow-lg border-[3px] border-stone-800">
+                            <div class="aspect-[9/19.5] rounded-[1.7rem] overflow-hidden bg-[#161724]">
+                                <img src="./assets/screen-v1.png" alt="YOEDO v1.0.0 Initial Release UI"
+                                    class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                        <p data-i18n="fwP1Cap" class="text-xs text-stone-500 text-center mt-3">
+                            หน้าจอแอป YOEDO เวอร์ชัน 1.0.0 (รุ่นแรก)
+                        </p>
+                    </div>
+                </div>
+
+                <!-- PANEL 2: Stats Visualization & VLM Chatbot (Active by Default) -->
+                <div id="phasePanel2" class="phase-panel grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <div class="lg:col-span-5 space-y-5">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold" data-i18n="fwStatus2">กำลังพัฒนา</span>
+                            <span class="text-xs text-stone-400 font-medium">Phase 2 / 3</span>
+                        </div>
+                        <h3 data-i18n="fwP2Heading" class="text-xl sm:text-2xl font-bold text-stone-900 leading-[1.4]">
+                            เฟส 2: แสดงผลสถิติและวิเคราะห์โรคด้วย VLM Chatbot
+                        </h3>
+                        <p data-i18n="fwP2Desc" class="text-sm sm:text-base text-stone-600 leading-[1.85]">
+                            ต่อยอดจากการสแกนใบด้วย YOLO-OBB สู่การสรุปภาพรวมสุขภาพทั้งต้นด้วยกราฟสถิติ ควบคู่กับการเชื่อม <strong class="font-semibold text-stone-800">Vision-Language Model (VLM)</strong> เพื่อเป็นแชทบอทถามตอบให้คำแนะนำที่เข้าใจง่ายเฉพาะเจาะจงกับภาพและอาการที่สแกนเจอจริง
+                        </p>
+
+                        <ul class="space-y-2 text-xs sm:text-sm text-stone-600">
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-amber-600 font-bold">●</span>
+                                <span data-i18n="fwP2B1">ส่งภาพใบทุเรียน + ผลกรอบ OBB + สัดส่วนสถิติทั้งต้นให้ VLM วิเคราะห์ร่วมกัน</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-amber-600 font-bold">●</span>
+                                <span data-i18n="fwP2B2">ตอบคำถามภาษาชาวสวนแบบโต้ตอบได้ โดยอ้างอิงคู่มือกรมวิชาการเกษตร (DOA / DOAE)</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-amber-600 font-bold">●</span>
+                                <span data-i18n="fwP2B3">แยกโหมดสแกนหลักให้ออฟไลน์ 100% เหมือนเดิม และใช้ VLM เพิ่มความลึกเมื่อต้องการปรึกษา</span>
+                            </li>
+                        </ul>
+
+                        <!-- TJ-SIF 2026 Conference Card -->
+                        <div class="flex flex-col sm:flex-row items-center gap-4 bg-[#F7FAF8] border border-[#E2E8E3] rounded-2xl p-4">
+                            <div class="bg-white rounded-xl p-2 border border-[#EAEFEA] shrink-0">
+                                <img src="./assets/logo-tjsif2026.png" alt="Thailand-Japan Student ICT Fair 2026 Logo"
+                                    class="h-14 w-auto object-contain">
+                            </div>
+                            <div class="text-center sm:text-left flex-1 space-y-2">
+                                <div>
+                                    <div data-i18n="fwTjsifTitle" class="font-bold text-stone-900 text-sm">Thailand-Japan Student ICT Fair 2026</div>
+                                    <p data-i18n="fwTjsifSub" class="text-xs text-stone-600 mt-0.5">
+                                        นำเสนอผลงานเฟส 2 ตามบทความวิจัย Preprint บน ResearchGate
+                                    </p>
+                                </div>
+                                <a href="https://www.researchgate.net/publication/417063848_YOEDO_A_Real-Time_Mobile_Application_for_Durian_Leaf_Disease_Detection_Using_YOLO-OBB"
+                                    target="_blank" rel="noopener noreferrer" data-i18n="fwTjsifBtn"
+                                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-yoedo-600 hover:bg-yoedo-700 text-white text-xs font-semibold shadow-sm transition">
+                                    อ่าน Preprint งาน TJ-SIF 2026 ↗
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive VLM Chat Simulation -->
+                    <div class="lg:col-span-7">
+                        <div class="rounded-2xl border border-[#D4E3D9] bg-[#F7FAF8] overflow-hidden shadow-sm">
+                            <!-- Chat Header -->
+                            <div class="bg-white border-b border-[#E2E8E3] px-4 py-3 flex items-center justify-between gap-2">
+                                <div class="flex items-center gap-2.5">
+                                    <img src="./assets/yoedo-logo.png" alt="YOEDO VLM" class="w-8 h-8 rounded-lg object-cover">
+                                    <div class="leading-tight">
+                                        <div class="font-bold text-stone-900 text-sm">YOEDO VLM Assistant</div>
+                                        <div data-i18n="vlmModeBadge" class="text-[11px] text-yoedo-700 font-medium">ตัวอย่างจำลอง Interactive</div>
+                                    </div>
+                                </div>
+                                <button id="vlmResetBtn" type="button" data-i18n="vlmReset"
+                                    class="text-xs font-medium text-stone-500 hover:text-yoedo-700 px-2.5 py-1 rounded-lg hover:bg-yoedo-50 transition">
+                                    เริ่มใหม่
+                                </button>
+                            </div>
+
+                            <!-- Simulated Scan Stats Context Bar -->
+                            <div class="bg-[#EAF5EF]/75 border-b border-[#D8E9DF] px-4 py-2.5 text-xs">
+                                <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                                    <span data-i18n="vlmContextLabel" class="font-semibold text-yoedo-900">บริบทจากผลสแกนทั้งต้นจำลอง (ต้นที่ 4):</span>
+                                    <span data-i18n="vlmContextNums" class="text-stone-600">ใบปกติ 72% • แอนแทรคโนส 18% • โฟมอปซิส 10%</span>
+                                </div>
+                                <div class="w-full h-2 rounded-full bg-white overflow-hidden flex">
+                                    <div class="bg-yoedo-600 h-full" style="width: 72%"></div>
+                                    <div class="bg-rose-500 h-full" style="width: 18%"></div>
+                                    <div class="bg-amber-400 h-full" style="width: 10%"></div>
+                                </div>
+                            </div>
+
+                            <!-- Chat Messages Container -->
+                            <div id="vlmChatLog" class="p-4 space-y-3 h-64 sm:h-72 overflow-y-auto text-xs sm:text-sm"></div>
+
+                            <!-- Quick Prompt Chips -->
+                            <div class="px-4 pt-2 pb-2.5 bg-white/80 border-t border-[#E6EDE8] space-y-2">
+                                <div data-i18n="vlmPromptHint" class="text-[11px] font-semibold text-stone-500">ลองกดคำถามตัวอย่าง หรือพิมพ์คำถามเกี่ยวกับโรคใบทุเรียน:</div>
+                                <div id="vlmQuickPrompts" class="flex flex-wrap gap-1.5">
+                                    <button type="button" data-prompt-id="summary" data-i18n="vlmQ1"
+                                        class="vlm-chip text-left text-xs bg-white hover:bg-yoedo-50 border border-[#D4E3D9] hover:border-yoedo-500 text-stone-700 px-3 py-1.5 rounded-xl transition">
+                                        อาการต้นนี้น่ากังวลไหม ต้องเริ่มทำอะไรก่อน?
+                                    </button>
+                                    <button type="button" data-prompt-id="compare" data-i18n="vlmQ2"
+                                        class="vlm-chip text-left text-xs bg-white hover:bg-yoedo-50 border border-[#D4E3D9] hover:border-yoedo-500 text-stone-700 px-3 py-1.5 rounded-xl transition">
+                                        แยกแอนแทรคโนสกับใบติดต่างกันยังไง?
+                                    </button>
+                                    <button type="button" data-prompt-id="tricho" data-i18n="vlmQ3"
+                                        class="vlm-chip text-left text-xs bg-white hover:bg-yoedo-50 border border-[#D4E3D9] hover:border-yoedo-500 text-stone-700 px-3 py-1.5 rounded-xl transition">
+                                        ผสมไตรโคเดอร์มากับยาฆ่าเชื้อราได้ไหม?
+                                    </button>
+                                </div>
+
+                                <!-- Local Keyword Chat Input -->
+                                <form id="vlmChatForm" class="flex gap-2 pt-1">
+                                    <input id="vlmInput" type="text"
+                                        data-i18n-placeholder="vlmInputPh"
+                                        placeholder="พิมพ์คำถาม เช่น รากเน่า, จุดสาหร่าย, ไตรโคเดอร์มา..."
+                                        class="flex-1 rounded-xl border border-[#D4E3D9] bg-white px-3.5 py-2 text-xs sm:text-sm text-stone-800 placeholder:text-stone-400 focus:outline-none focus:border-yoedo-600 focus:ring-2 focus:ring-yoedo-100">
+                                    <button type="submit" data-i18n="vlmSend"
+                                        class="px-4 py-2 rounded-xl bg-yoedo-600 hover:bg-yoedo-700 text-white text-xs sm:text-sm font-semibold transition shrink-0">
+                                        ส่ง
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PANEL 3: Drone Footage Analysis for Smart Farming -->
+                <div id="phasePanel3" class="phase-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-6 space-y-5">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-700 border border-sky-200 text-xs font-semibold" data-i18n="fwStatus3">อนาคต</span>
+                            <span class="text-xs text-stone-400 font-medium">Phase 3 / 3</span>
+                        </div>
+                        <h3 data-i18n="fwP3Heading" class="text-xl sm:text-2xl font-bold text-stone-900 leading-[1.4]">
+                            เฟส 3: วิเคราะห์ภาพจากโดรนสู่เกษตรอัจฉริยะอัตโนมัติ
+                        </h3>
+                        <p data-i18n="fwP3Desc" class="text-sm sm:text-base text-stone-600 leading-[1.85]">
+                            ขยายขอบเขตจากการเดินส่องทีละใบในสวน สู่การนำวิดีโอและภาพมุมสูงจากโดรนมาวิเคราะห์ด้วยโมเดล YOLO-OBB เพื่อสำรวจทรงพุ่มในแปลงขนาดใหญ่ ตรวจจับจุดเริ่มระบาดบนยอดสูงที่เดินสำรวจไม่ถึง และต่อยอดสู่การดูแลเฉพาะจุด (Precision Smart Farming)
+                        </p>
+
+                        <!-- Interactive 4-Step Drone Workflow Pills -->
+                        <div class="space-y-3">
+                            <div class="flex flex-wrap gap-2" role="group" aria-label="Drone pipeline steps">
+                                <button type="button" data-dstep="1" data-i18n="fwD1Btn"
+                                    class="drone-step-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-yoedo-600 text-white shadow-sm transition">1. บินโดรนเก็บภาพ</button>
+                                <button type="button" data-dstep="2" data-i18n="fwD2Btn"
+                                    class="drone-step-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#F3F6F4] text-stone-700 border border-[#DCE5DE] hover:border-yoedo-400 transition">2. ตรวจจับ YOLO-OBB</button>
+                                <button type="button" data-dstep="3" data-i18n="fwD3Btn"
+                                    class="drone-step-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#F3F6F4] text-stone-700 border border-[#DCE5DE] hover:border-yoedo-400 transition">3. แผนที่ความเสี่ยงแปลง</button>
+                                <button type="button" data-dstep="4" data-i18n="fwD4Btn"
+                                    class="drone-step-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#F3F6F4] text-stone-700 border border-[#DCE5DE] hover:border-yoedo-400 transition">4. ดูแลเฉพาะจุด</button>
+                            </div>
+                            <div id="droneStepBox" class="bg-[#F7FAF8] border border-[#DCE5DE] rounded-2xl p-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
+                                <strong class="text-stone-900">ขั้นที่ 1 — บินโดรนสำรวจทรงพุ่มมุมสูง:</strong> เก็บภาพและวิดีโอเหนือกิ่งยอดทุเรียนในแปลงขนาดใหญ่ได้อย่างรวดเร็ว ครอบคลุมจุดสูงที่มองด้วยตาเปล่าจากพื้นดินได้ยาก
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Real Drone Analysis Video -->
+                    <div class="lg:col-span-6 space-y-3">
+                        <div class="rounded-2xl overflow-hidden bg-stone-950 border border-[#DCE5DE] shadow-md">
+                            <video id="droneDemoVideo" controls playsinline muted loop preload="metadata"
+                                class="w-full h-auto max-h-[380px] object-contain">
+                                <source src="./assets/drone-analysis-demo.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <p data-i18n="fwDroneCap" class="text-xs text-stone-500 text-center leading-relaxed">
+                            ตัวอย่างคลิปวิดีโอจริงจากโดรนที่นำมาทดสอบวิเคราะห์ด้วยโมเดล YOLO-OBB ของทีม YOEDO
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feedback CTA Strip -->
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-3 bg-white/15 border border-white/25 backdrop-blur-sm rounded-2xl px-5 py-4 text-xs sm:text-sm">
+                <span data-i18n="fwFeedbackText" class="text-white">มีไอเดียหรือฟีเจอร์ที่อยากเห็นในเฟส 2–3 (เช่น คำถามที่อยากให้ VLM ตอบ หรือฟีเจอร์โดรน)?</span>
+                <a href="/about#feedback" data-i18n="fwFeedbackBtn"
+                    class="font-semibold text-emerald-100 hover:text-white hover:underline shrink-0">
+                    ส่งข้อเสนอแนะถึงผู้พัฒนา →
+                </a>
+            </div>
+            </div>
+        </section>
 
         <!-- Bottom CTA -->
-        <section class="reveal rounded-3xl bg-gradient-to-br from-[#EAF5EF] via-[#F2F8F4] to-[#E6F3EC] border border-[#C8E3D4] p-8 sm:p-10">
+        <div class="max-w-5xl mx-auto px-5 sm:px-6 py-10 sm:py-12">
+        <section class="reveal rounded-3xl bg-gradient-to-br from-[#EAF5EF] via-[#F2F8F4] to-[#E6F3EC] border border-[#C8E3D4] p-6 sm:p-8">
             <div class="flex flex-col md:flex-row items-center justify-between gap-7 text-center md:text-left">
                 <div class="flex flex-col sm:flex-row items-center gap-5">
                     <img src="./assets/yoedo-logo.png" alt="YOEDO Durian Leaf Scanner"
@@ -538,13 +856,14 @@
                 </a>
             </div>
         </section>
+        </div>
 
     </main>
 
     <!-- Footer -->
     <footer class="border-t border-[#DFE7E1] bg-white/90">
         <div
-            class="max-w-5xl mx-auto px-5 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
+            class="max-w-5xl mx-auto px-5 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
             <div class="flex items-center gap-2.5">
                 <img src="./assets/cateatmars-logo.jpg" alt="cateatmars.dev" class="w-7 h-7 rounded-lg object-cover shadow-sm">
                 <span>© 2026 cateatmars.dev • Open source under Apache-2.0 License.</span>
@@ -618,6 +937,54 @@
                 map5095Desc: 'ค่าเฉลี่ยความแม่นยำข้ามช่วงเกณฑ์การซ้อนทับ IoU ตั้งแต่ 0.50 ถึง 0.95',
                 paperHeading: 'เอกสารวิจัยและซอร์สโค้ดอ้างอิง',
                 liveCap: 'ตัวอย่างผลลัพธ์การตรวจจับแบบเรียลไทม์บนมือถือ Android ด้วยโมเดลที่แปลงเป็น TensorFlow Lite',
+                fwBadge: 'แผนการพัฒนาในอนาคต • Future Work',
+                fwTitle: 'แผนการพัฒนา YOEDO 3 เฟส (Interactive Roadmap)',
+                fwSubtitle: 'กดเลือกแต่ละเฟสด้านล่างเพื่อดูความคืบหน้า เวทีวิชาการ ทดลองแชทบอท VLM จำลอง และรับชมตัวอย่างการวิเคราะห์คลิปโดรนจริง',
+                fwStatus1: 'เสร็จแล้ว • v1.0.0',
+                fwStatus2: 'กำลังพัฒนา',
+                fwStatus3: 'อนาคต',
+                fwTab1Title: 'Offline & Realtime Camera Detection',
+                fwTab1Sub: 'สแกนกล้องออฟไลน์ • นำเสนอในงาน AMM 2026',
+                fwTab2Title: 'Stats & Disease Analysis via VLM',
+                fwTab2Sub: 'กราฟสถิติ + แชทบอท VLM • Preprint งาน TJ-SIF 2026',
+                fwTab3Title: 'Drone Footage Smart Farming',
+                fwTab3Sub: 'วิเคราะห์คลิปโดรนอัตโนมัติทั่วแปลงทุเรียน',
+                fwP1Heading: 'เฟส 1: ระบบตรวจจับโรคผ่านกล้องแบบออฟไลน์และเรียลไทม์',
+                fwP1Desc: 'พัฒนาสำเร็จและเปิดให้เกษตรกรใช้งานจริงแล้วในแอป YOEDO เวอร์ชัน 1.0.0 บน Google Play Store โดยใช้โมเดล YOLO26-OBB แปลงเป็น TensorFlow Lite เพื่อตรวจจับใบทุเรียนทั้ง 7 ประเภทได้ทันทีบนสมาร์ตโฟนแม้ไม่มีอินเทอร์เน็ต',
+                fwP1B1: 'รันโมเดล YOLO-OBB แบบ Quantized บนเครื่อง 100% ไม่ต้องใช้อินเทอร์เน็ต',
+                fwP1B2: 'ครอบคลุม 5 โรคใบทุเรียนหลัก + ใบปกติ + อาการอื่นๆ พร้อมคู่มือดูแลอ้างอิง DOA/DOAE',
+                fwP1B3: 'นำเสนอผลงานวิชาการในงานประชุม The 30th Annual Meeting in Mathematics (AMM 2026) ณ มหาวิทยาลัยขอนแก่น',
+                fwAmmTitle: 'The 30th Annual Meeting in Mathematics (AMM 2026)',
+                fwAmmSub: 'นำเสนอผลงานเฟส 1 ณ มหาวิทยาลัยขอนแก่น (Khon Kaen University)',
+                fwAmmBtn: 'อ่านบทความวิจัย AMM 2026 (ResearchGate) ↗',
+                fwP1Cap: 'หน้าจอแอป YOEDO เวอร์ชัน 1.0.0 (รุ่นแรก)',
+                fwP2Heading: 'เฟส 2: แสดงผลสถิติและวิเคราะห์โรคด้วย VLM Chatbot',
+                fwP2Desc: 'ต่อยอดจากการสแกนใบด้วย YOLO-OBB สู่การสรุปภาพรวมสุขภาพทั้งต้นด้วยกราฟสถิติ ควบคู่กับการเชื่อม Vision-Language Model (VLM) เพื่อเป็นแชทบอทถามตอบให้คำแนะนำที่เข้าใจง่ายเฉพาะเจาะจงกับภาพและอาการที่สแกนเจอจริง',
+                fwP2B1: 'ส่งภาพใบทุเรียน + ผลกรอบ OBB + สัดส่วนสถิติทั้งต้นให้ VLM วิเคราะห์ร่วมกัน',
+                fwP2B2: 'ตอบคำถามภาษาชาวสวนแบบโต้ตอบได้ โดยอ้างอิงคู่มือกรมวิชาการเกษตร (DOA / DOAE)',
+                fwP2B3: 'แยกโหมดสแกนหลักให้ออฟไลน์ 100% เหมือนเดิม และใช้ VLM เพิ่มความลึกเมื่อต้องการปรึกษา',
+                fwTjsifTitle: 'Thailand-Japan Student ICT Fair 2026',
+                fwTjsifSub: 'นำเสนอผลงานเฟส 2 ตามบทความวิจัย Preprint บน ResearchGate',
+                fwTjsifBtn: 'อ่าน Preprint งาน TJ-SIF 2026 ↗',
+                vlmModeBadge: 'ตัวอย่างจำลอง Interactive',
+                vlmReset: 'เริ่มใหม่',
+                vlmContextLabel: 'บริบทจากผลสแกนทั้งต้นจำลอง (ต้นที่ 4):',
+                vlmContextNums: 'ใบปกติ 72% • แอนแทรคโนส 18% • โฟมอปซิส 10%',
+                vlmPromptHint: 'ลองกดคำถามตัวอย่าง หรือพิมพ์คำถามเกี่ยวกับโรคใบทุเรียน:',
+                vlmQ1: 'อาการต้นนี้น่ากังวลไหม ต้องเริ่มทำอะไรก่อน?',
+                vlmQ2: 'แยกแอนแทรคโนสกับใบติดต่างกันยังไง?',
+                vlmQ3: 'ผสมไตรโคเดอร์มากับยาฆ่าเชื้อราได้ไหม?',
+                vlmInputPh: 'พิมพ์คำถาม เช่น รากเน่า, จุดสาหร่าย, ไตรโคเดอร์มา...',
+                vlmSend: 'ส่ง',
+                fwP3Heading: 'เฟส 3: วิเคราะห์ภาพจากโดรนสู่เกษตรอัจฉริยะอัตโนมัติ',
+                fwP3Desc: 'ขยายขอบเขตจากการเดินส่องทีละใบในสวน สู่การนำวิดีโอและภาพมุมสูงจากโดรนมาวิเคราะห์ด้วยโมเดล YOLO-OBB เพื่อสำรวจทรงพุ่มในแปลงขนาดใหญ่ ตรวจจับจุดเริ่มระบาดบนยอดสูงที่เดินสำรวจไม่ถึง และต่อยอดสู่การดูแลเฉพาะจุด (Precision Smart Farming)',
+                fwD1Btn: '1. บินโดรนเก็บภาพ',
+                fwD2Btn: '2. ตรวจจับ YOLO-OBB',
+                fwD3Btn: '3. แผนที่ความเสี่ยงแปลง',
+                fwD4Btn: '4. ดูแลเฉพาะจุด',
+                fwDroneCap: 'ตัวอย่างคลิปวิดีโอจริงจากโดรนที่นำมาทดสอบวิเคราะห์ด้วยโมเดล YOLO-OBB ของทีม YOEDO',
+                fwFeedbackText: 'มีไอเดียหรือฟีเจอร์ที่อยากเห็นในเฟส 2–3 (เช่น คำถามที่อยากให้ VLM ตอบ หรือฟีเจอร์โดรน)?',
+                fwFeedbackBtn: 'ส่งข้อเสนอแนะถึงผู้พัฒนา →',
                 ctaTitle: 'ลองใช้งานจริงบนสมาร์ตโฟน Android ได้เลย',
                 ctaDesc: 'ดาวน์โหลดแอป YOEDO ฟรี พร้อมเมนูภาษาไทย-อังกฤษ ใช้งานได้ทันทีกลางสวนโดยไม่ต้องต่อเน็ต'
             },
@@ -674,6 +1041,54 @@
                 map5095Desc: 'Mean Average Precision averaged across IoU thresholds from 0.50 to 0.95.',
                 paperHeading: 'Publications & Source Code',
                 liveCap: 'Real-time on-device YOLO26-OBB inference running offline inside the Android app.',
+                fwBadge: 'Future Work • Development Roadmap',
+                fwTitle: 'YOEDO 3-Phase Development Roadmap (Interactive)',
+                fwSubtitle: 'Select any phase below to explore milestones, academic conferences, our interactive VLM chatbot preview, and real drone analysis footage.',
+                fwStatus1: 'Completed • v1.0.0',
+                fwStatus2: 'In Progress',
+                fwStatus3: 'Planned',
+                fwTab1Title: 'Offline & Realtime Camera Detection',
+                fwTab1Sub: 'Offline mobile scanner • Presented at AMM 2026',
+                fwTab2Title: 'Stats & Disease Analysis via VLM',
+                fwTab2Sub: 'Tree stats + VLM chatbot • TJ-SIF 2026 Preprint',
+                fwTab3Title: 'Drone Footage Smart Farming',
+                fwTab3Sub: 'Automated orchard-scale drone analysis',
+                fwP1Heading: 'Phase 1: Offline & Real-Time Camera Detection',
+                fwP1Desc: 'Completed and released in YOEDO v1.0.0 on Google Play. Uses a quantized YOLO26-OBB TensorFlow Lite model to detect 7 durian leaf classes directly on Android smartphones without internet access.',
+                fwP1B1: '100% on-device quantized YOLO-OBB inference with zero internet dependency',
+                fwP1B2: 'Covers 5 major foliar diseases + Healthy + Others with DOA/DOAE care guides',
+                fwP1B3: 'Presented at The 30th Annual Meeting in Mathematics (AMM 2026), Khon Kaen University',
+                fwAmmTitle: 'The 30th Annual Meeting in Mathematics (AMM 2026)',
+                fwAmmSub: 'Phase 1 research presented at Khon Kaen University, Thailand',
+                fwAmmBtn: 'Read AMM 2026 Paper (ResearchGate) ↗',
+                fwP1Cap: 'YOEDO v1.0.0 Initial Release UI',
+                fwP2Heading: 'Phase 2: Stats Visualization & Disease Analysis via VLM',
+                fwP2Desc: 'Combining whole-tree scan statistics with a Vision-Language Model (VLM) chatbot so growers can ask interactive follow-up questions tailored to their actual scanned leaves and orchard conditions.',
+                fwP2B1: 'Feeds leaf imagery, YOLO-OBB detections, and whole-tree statistics into the VLM together',
+                fwP2B2: 'Answers grower questions in plain Thai & English grounded in DOA/DOAE guidelines',
+                fwP2B3: 'Keeps core camera scanning 100% offline while adding VLM consultation on demand',
+                fwTjsifTitle: 'Thailand-Japan Student ICT Fair 2026',
+                fwTjsifSub: 'Phase 2 concept & application presented per TJ-SIF 2026 Preprint',
+                fwTjsifBtn: 'Read TJ-SIF 2026 Preprint ↗',
+                vlmModeBadge: 'Interactive Concept Preview',
+                vlmReset: 'Reset',
+                vlmContextLabel: 'Simulated Whole-Tree Scan Context (Tree #4):',
+                vlmContextNums: 'Healthy 72% • Anthracnose 18% • Phomopsis 10%',
+                vlmPromptHint: 'Tap a sample question or type a durian disease keyword:',
+                vlmQ1: 'How serious is this tree scan, and what should I do first?',
+                vlmQ2: 'How do I tell Anthracnose apart from Rhizoctonia?',
+                vlmQ3: 'Can I tank-mix Trichoderma with chemical fungicides?',
+                vlmInputPh: 'Ask e.g. phytophthora, algal spot, trichoderma...',
+                vlmSend: 'Send',
+                fwP3Heading: 'Phase 3: Drone Footage Analysis for Automatic Smart Farming',
+                fwP3Desc: 'Scaling beyond handheld scanning to analyze aerial drone footage with YOLO-OBB across large durian orchards—spotting high-canopy outbreaks early and enabling precision smart farming.',
+                fwD1Btn: '1. Aerial Drone Capture',
+                fwD2Btn: '2. YOLO-OBB Detection',
+                fwD3Btn: '3. Orchard Risk Map',
+                fwD4Btn: '4. Precision Care',
+                fwDroneCap: 'Real drone footage analyzed using the YOEDO team’s YOLO-OBB detection model',
+                fwFeedbackText: 'Have ideas or features you’d love to see in Phases 2–3 (VLM questions or drone tools)?',
+                fwFeedbackBtn: 'Send feedback to developers →',
                 ctaTitle: 'Try YOEDO Free on Your Android Phone',
                 ctaDesc: 'Bilingual Thai & English UI, ready to scan offline anywhere in your orchard.'
             }
@@ -729,6 +1144,20 @@
                 }
             });
 
+            document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+                const key = el.dataset.i18nPlaceholder;
+                if (howI18n[lang][key] !== undefined) {
+                    el.placeholder = howI18n[lang][key];
+                }
+            });
+
+            if (typeof resetVlmChat === 'function') {
+                resetVlmChat(lang);
+            }
+            if (typeof setDroneStep === 'function') {
+                setDroneStep(activeDroneStep, lang);
+            }
+
             siteLangBtns.forEach((btn) => {
                 const isActive = btn.dataset.setLang === lang;
                 btn.className = isActive
@@ -741,8 +1170,173 @@
             document.body.classList.add('lang-fade');
         }
 
+        let currentLang = 'th';
+        const phaseTabs = document.querySelectorAll('.phase-tab');
+        const phasePanels = {
+            '1': document.getElementById('phasePanel1'),
+            '2': document.getElementById('phasePanel2'),
+            '3': document.getElementById('phasePanel3')
+        };
+
+        function setActivePhase(phase) {
+            phaseTabs.forEach((tab) => {
+                const active = tab.dataset.phase === phase;
+                tab.setAttribute('aria-selected', active ? 'true' : 'false');
+                tab.className = active
+                    ? 'phase-tab text-left rounded-2xl p-4 sm:p-5 border-2 border-white bg-white shadow-lg ring-2 ring-emerald-200/60 transition-all duration-200'
+                    : 'phase-tab text-left rounded-2xl p-4 sm:p-5 border border-white/35 bg-white/85 hover:bg-white transition-all duration-200';
+            });
+            Object.entries(phasePanels).forEach(([key, panel]) => {
+                if (!panel) return;
+                if (key === phase) {
+                    panel.classList.remove('hidden');
+                    panel.classList.add('lang-fade');
+                } else {
+                    panel.classList.add('hidden');
+                }
+            });
+        }
+
+        phaseTabs.forEach((tab) => {
+            tab.addEventListener('click', () => setActivePhase(tab.dataset.phase));
+        });
+
+        // Interactive Phase 2 VLM Chat Preview (100% client-side, zero API cost)
+        const vlmChatLog = document.getElementById('vlmChatLog');
+        const vlmChatForm = document.getElementById('vlmChatForm');
+        const vlmInput = document.getElementById('vlmInput');
+        const vlmResetBtn = document.getElementById('vlmResetBtn');
+
+        const vlmResponses = {
+            th: {
+                welcome: 'สวัสดีครับ! ผมคือต้นแบบ <strong>YOEDO VLM Assistant</strong> — จากผลสแกนจำลองต้นที่ 4 (ใบปกติ 72%, แอนแทรคโนส 18%, โฟมอปซิส 10%) ลองกดคำถามด้านล่างหรือพิมพ์ชื่อโรคที่อยากสอบถามได้เลยครับ',
+                typing: 'กำลังวิเคราะห์ข้อมูลภาพและสถิติ...',
+                summary: '<strong>สรุปต้นที่ 4 (ระดับเฝ้าระวังปานกลาง):</strong> ใบส่วนใหญ่ยังแข็งแรง (72%) แต่เริ่มพบ <strong>แอนแทรคโนส 18%</strong> ซึ่งลามไวในช่วงร้อนชื้น<br><strong>สิ่งที่ควรเริ่มทำก่อน:</strong><br>1. ตัดใบและกิ่งที่เป็นแผลจุดสีน้ำตาลออกเผานอกแปลง<br>2. พ่น <em>โพรคลอราซ (20–30 มล./น้ำ 20 ลิตร)</em> หรือ <em>อะซอกซีสโตรบิน</em> สลับกลุ่มยาทุก 5–7 วัน<br>3. บำรุงน้ำและธาตุอาหารเพื่อลดอาการใบจุดโฟมอปซิส (10%) ที่มักเกิดเมื่อต้นเครียด',
+                compare: '<strong>วิธีแยกแอนแทรคโนส vs ใบติด (Rhizoctonia):</strong><br>• <strong>แอนแทรคโนส:</strong> แผลสีน้ำตาลแดงขอบชัด ขยายเป็นวงซ้อนกันและมีจุดตุ่มสีดำเล็กๆ ตรงกลาง มักเริ่มจากปลายหรือขอบใบ<br>• <strong>ใบติด:</strong> แผลช้ำคล้ายน้ำร้อนลวกและจุดเด่นคือมี <em>เส้นใยสีขาวคล้ายใยแมงมุม</em> ยึดใบหลายใบติดกันเป็นกระจุกคากิ่ง',
+                tricho: '<strong>ห้ามผสมไตรโคเดอร์มาร่วมกับสารเคมีฆ่าเชื้อราในถังเดียวกันเด็ดขาดครับ</strong> เพราะสารเคมีจะทำลายเชื้อราไตรโคเดอร์มา ควรเว้นระยะห่างระหว่างการใช้ชีวภัณฑ์กับสารเคมีอย่างน้อย <strong>7–10 วัน</strong> ตามคำแนะนำกรมวิชาการเกษตร (DOA)',
+                phyto: '<strong>โรครากเน่าโคนเน่า (Phytophthora):</strong> รีบขุดร่องระบายน้ำรอบโคนต้นอย่าให้น้ำขัง สำรวจโคนต้นหากมีน้ำยางสีน้ำตาลแดงให้ถากเปลือกเน่าออกแล้วป้าย <em>ฟอสอีทิล-อะลูมิเนียม</em> หรือ <em>เมทาแลกซิล</em> ทุก 7 วันครับ',
+                algal: '<strong>โรคจุดสาหร่าย (Cephaleuros):</strong> มักเกิดในพุ่มทึบอับชื้น เริ่มจากตัดแต่งกิ่งให้แดดส่องถึงทรงพุ่ม และพ่นสารกลุ่มคอปเปอร์ เช่น <em>คอปเปอร์ออกซีคลอไรด์ (30–50 กรัม/น้ำ 20 ลิตร)</em> ผสมสารจับใบ (เลี่ยงพ่นช่วงดอกบาน)',
+                fallback: 'ขอบคุณสำหรับคำถามครับ! ในเวอร์ชันจริงของ <strong>Phase 2</strong> โมเดล VLM จะรับภาพใบทุเรียนและสถิติการสแกนจริงของคุณไปวิเคราะห์แบบละเอียดได้ทุกคำถาม ตอนนี้ลองกดปุ่มคำถามตัวอย่าง หรือพิมพ์คำว่า <em>รากเน่า</em>, <em>แอนแทรคโนส</em>, <em>ใบติด</em>, <em>จุดสาหร่าย</em> หรือ <em>ไตรโคเดอร์มา</em> ดูได้ครับ'
+            },
+            en: {
+                welcome: 'Hi! I’m the <strong>YOEDO VLM Assistant</strong> preview. Based on simulated Tree #4 stats (72% Healthy, 18% Anthracnose, 10% Phomopsis), tap a sample prompt below or ask about any durian leaf disease!',
+                typing: 'Analyzing leaf imagery & scan stats...',
+                summary: '<strong>Tree #4 Summary (Moderate Alert):</strong> Most foliage is healthy (72%), but <strong>18% Anthracnose</strong> requires early action in warm, humid weather.<br><strong>Recommended first steps:</strong><br>1. Prune and burn spotted leaves/twigs outside the orchard.<br>2. Spray <em>Prochloraz (20–30 ml/20 L)</em> or <em>Azoxystrobin</em>, rotating fungicide groups every 5–7 days.<br>3. Maintain balanced watering & nutrients to suppress Phomopsis (10%).',
+                compare: '<strong>Anthracnose vs. Rhizoctonia Leaf Blight:</strong><br>• <strong>Anthracnose:</strong> Crisp reddish-brown lesions with concentric rings and tiny black spore dots.<br>• <strong>Rhizoctonia:</strong> Scalded blotches with distinctive <em>white cobweb-like fungal threads</em> gluing dead leaves into hanging clusters.',
+                tricho: '<strong>Never tank-mix Trichoderma with chemical fungicides</strong>—fungicides kill beneficial Trichoderma spores. Always keep a <strong>7–10 day interval</strong> between biological and chemical applications (DOA guideline).',
+                phyto: '<strong>Phytophthora Root &amp; Stem Rot:</strong> Immediately improve drainage around the trunk. If reddish-brown gum oozes from bark, scrape necrotic tissue and paste with <em>Fosetyl-aluminium</em> or <em>Metalaxyl</em> every 7 days.',
+                algal: '<strong>Algal Leaf Spot (Cephaleuros):</strong> Common in shaded dense canopies. Prune inner branches for sunlight and spray <em>Copper oxychloride (30–50 g/20 L)</em> with a surfactant (avoid spraying during open bloom).',
+                fallback: 'Great question! In the live <strong>Phase 2</strong> release, the VLM will inspect your actual leaf photo and whole-tree stats directly. In this free browser preview, try tapping the prompts or typing <em>phytophthora</em>, <em>algal</em>, <em>rhizoctonia</em>, or <em>trichoderma</em>.'
+            }
+        };
+
+        function appendVlmMsg(html, isUser = false) {
+            if (!vlmChatLog) return null;
+            const wrap = document.createElement('div');
+            wrap.className = isUser ? 'flex justify-end' : 'flex justify-start';
+            const bubble = document.createElement('div');
+            bubble.className = isUser
+                ? 'max-w-[85%] rounded-2xl rounded-br-sm bg-yoedo-600 text-white px-3.5 py-2.5 leading-relaxed shadow-sm'
+                : 'max-w-[90%] rounded-2xl rounded-bl-sm bg-white border border-[#DCE5DE] text-stone-700 px-3.5 py-2.5 leading-relaxed shadow-sm';
+            if (isUser) {
+                bubble.textContent = html;
+            } else {
+                bubble.innerHTML = html;
+            }
+            wrap.appendChild(bubble);
+            vlmChatLog.appendChild(wrap);
+            vlmChatLog.scrollTop = vlmChatLog.scrollHeight;
+            return wrap;
+        }
+
+        function resetVlmChat(lang = currentLang) {
+            if (!vlmChatLog) return;
+            vlmChatLog.innerHTML = '';
+            appendVlmMsg(vlmResponses[lang].welcome, false);
+        }
+
+        function getReplyKey(text, presetId) {
+            if (presetId) return presetId;
+            const q = text.toLowerCase();
+            if (q.includes('รากเน่า') || q.includes('ไฟทอป') || q.includes('phyto')) return 'phyto';
+            if (q.includes('สาหร่าย') || q.includes('สนิม') || q.includes('algal')) return 'algal';
+            if (q.includes('ไตรโค') || q.includes('tricho') || q.includes('ผสม')) return 'tricho';
+            if (q.includes('ใบติด') || q.includes('rhizo') || q.includes('ต่างกัน') || q.includes('แยก')) return 'compare';
+            if (q.includes('ต้นนี้') || q.includes('สรุป') || q.includes('แอนแทรค') || q.includes('anthrac') || q.includes('summary')) return 'summary';
+            return 'fallback';
+        }
+
+        function handleVlmAsk(userText, presetId = null) {
+            const clean = (userText || '').trim();
+            if (!clean) return;
+            appendVlmMsg(clean, true);
+            const typingEl = appendVlmMsg('<span class="text-stone-400 italic">' + vlmResponses[currentLang].typing + '</span>', false);
+            const replyKey = getReplyKey(clean, presetId);
+            setTimeout(() => {
+                if (typingEl) typingEl.remove();
+                appendVlmMsg(vlmResponses[currentLang][replyKey], false);
+            }, 380);
+        }
+
+        document.querySelectorAll('.vlm-chip').forEach((chip) => {
+            chip.addEventListener('click', () => handleVlmAsk(chip.textContent, chip.dataset.promptId));
+        });
+
+        if (vlmChatForm && vlmInput) {
+            vlmChatForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const text = vlmInput.value;
+                vlmInput.value = '';
+                handleVlmAsk(text);
+            });
+        }
+
+        if (vlmResetBtn) {
+            vlmResetBtn.addEventListener('click', () => resetVlmChat(currentLang));
+        }
+
+        // Phase 3 Interactive 4-Step Drone Workflow
+        const droneStepBtns = document.querySelectorAll('.drone-step-btn');
+        const droneStepBox = document.getElementById('droneStepBox');
+        let activeDroneStep = '1';
+
+        const droneStepsText = {
+            th: {
+                '1': '<strong class="text-stone-900">ขั้นที่ 1 — บินโดรนสำรวจทรงพุ่มมุมสูง:</strong> เก็บภาพและวิดีโอเหนือกิ่งยอดทุเรียนในแปลงขนาดใหญ่ได้อย่างรวดเร็ว ครอบคลุมจุดสูงที่มองด้วยตาเปล่าจากพื้นดินได้ยาก',
+                '2': '<strong class="text-stone-900">ขั้นที่ 2 — ตรวจจับโรคแบบหมุนกรอบ (YOLO-OBB):</strong> รันโมเดลตรวจจับใบทุเรียนบนเฟรมวิดีโอจากโดรน เพื่อแยกใบปกติและใบที่เริ่มมีจุดโรคแม้ใบซ้อนทับกันเป็นพุ่ม',
+                '3': '<strong class="text-stone-900">ขั้นที่ 3 — สร้างแผนที่ความเสี่ยงทั้งสวน (Orchard Health Map):</strong> ผูกตำแหน่งพิกัดต้นที่พบอาการผิดปกติเข้ากับแผนที่แปลง เพื่อเห็นโซนที่ต้องเฝ้าระวังก่อนโรคระบาดวงกว้าง',
+                '4': '<strong class="text-stone-900">ขั้นที่ 4 — ดูแลและพ่นยาเฉพาะจุด (Precision Farming):</strong> ลดต้นทุนสารเคมีและแรงงาน โดยเลือกตัดแต่งกิ่งหรือพ่นสารบำบัดเฉพาะต้นและโซนที่ตรวจพบความเสี่ยงจริง'
+            },
+            en: {
+                '1': '<strong class="text-stone-900">Step 1 — Aerial Drone Capture:</strong> Rapidly film upper durian canopies across large orchards, reaching high branches impossible to inspect from the ground.',
+                '2': '<strong class="text-stone-900">Step 2 — YOLO-OBB Aerial Detection:</strong> Run rotated bounding-box detection across drone video frames to separate diseased and healthy foliage in dense canopies.',
+                '3': '<strong class="text-stone-900">Step 3 — Orchard Health Risk Map:</strong> Aggregate per-tree detections into an orchard-level overview highlighting outbreak hotspots before they spread.',
+                '4': '<strong class="text-stone-900">Step 4 — Precision Smart Farming:</strong> Enable targeted pruning and spot-spraying only where needed, reducing chemical usage and orchard labor.'
+            }
+        };
+
+        function setDroneStep(step, lang = currentLang) {
+            activeDroneStep = step;
+            droneStepBtns.forEach((btn) => {
+                const active = btn.dataset.dstep === step;
+                btn.className = active
+                    ? 'drone-step-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-yoedo-600 text-white shadow-sm transition'
+                    : 'drone-step-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#F3F6F4] text-stone-700 border border-[#DCE5DE] hover:border-yoedo-400 transition';
+            });
+            if (droneStepBox && droneStepsText[lang] && droneStepsText[lang][step]) {
+                droneStepBox.innerHTML = droneStepsText[lang][step];
+            }
+        }
+
+        droneStepBtns.forEach((btn) => {
+            btn.addEventListener('click', () => setDroneStep(btn.dataset.dstep, currentLang));
+        });
+
         siteLangBtns.forEach((btn) => {
-            btn.addEventListener('click', () => setSiteLanguage(btn.dataset.setLang));
+            btn.addEventListener('click', () => {
+                currentLang = btn.dataset.setLang;
+                setSiteLanguage(currentLang);
+            });
         });
 
         const urlLang = new URLSearchParams(window.location.search).get('lang');
@@ -751,8 +1345,12 @@
             savedLang = localStorage.getItem('yoedo_lang') || 'th';
         } catch (_) {}
         const initialLang = urlLang === 'en' || urlLang === 'th' ? urlLang : savedLang;
+        currentLang = initialLang;
         if (initialLang === 'en') {
             setSiteLanguage('en', false);
+        } else {
+            resetVlmChat('th');
+            setDroneStep('1', 'th');
         }
 
         // Scroll-reveal observer
@@ -771,7 +1369,7 @@
                         }
                     });
                 },
-                { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+                { threshold: 0.01, rootMargin: '0px 0px 40px 0px' }
             );
             revealEls.forEach((el) => revealObserver.observe(el));
         } else {
