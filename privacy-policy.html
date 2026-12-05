@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>นโยบายความเป็นส่วนตัว | YOEDO App</title>
     <meta name="description"
-        content="นโยบายความเป็นส่วนตัวของแอปพลิเคชัน YOEDO (You Only Eat Durian Once) ประมวลผลตรวจจับโรคบนเครื่อง (On-Device AI) พร้อมฟีเจอร์เสริม Cloud VLM (Beta) ที่ส่งภาพชั่วคราวผ่าน HTTPS โดยไม่เก็บภาพถาวร">
+        content="นโยบายความเป็นส่วนตัวของแอปพลิเคชัน YOEDO (You Only Eat Durian Once) ประมวลผล AI บนเครื่อง 100% ไม่เก็บหรือส่งต่อข้อมูลส่วนบุคคล">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#028c57">
     <link rel="canonical" href="https://yoedo.vercel.app/privacy-policy">
@@ -245,7 +245,7 @@
                 <span data-i18n="heroAppPrefix">แอปพลิเคชัน</span> <strong class="font-semibold text-stone-800">YOEDO (You Only Eat Durian Once)</strong>
             </p>
             <p data-i18n="effectiveDate" class="text-xs sm:text-sm text-stone-500">
-                วันที่มีผลบังคับใช้ (Effective Date): 3 ธันวาคม 2569 / December 3, 2026
+                วันที่มีผลบังคับใช้ (Effective Date): 2 พฤศจิกายน 2569 / November 2, 2026
             </p>
         </div>
     </section>
@@ -280,122 +280,94 @@
                     ตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA) รวมถึงนโยบายข้อมูลผู้ใช้ของ Google Play (Google Play User Data Policy)
                 </p>
                 <p>
-                    นโยบายความเป็นส่วนตัวฉบับนี้จัดทำขึ้นเพื่อชี้แจงแนวปฏิบัติเกี่ยวกับการเข้าถึง การประมวลผล การส่งผ่านข้อมูลชั่วคราว และการคุ้มครองข้อมูลในการใช้งานแอปพลิเคชัน ดังมีรายละเอียดต่อไปนี้:
+                    นโยบายความเป็นส่วนตัวฉบับนี้จัดทำขึ้นเพื่อชี้แจงแนวปฏิบัติเกี่ยวกับการเข้าถึง การใช้งาน และการคุ้มครองข้อมูลในการใช้งานแอปพลิเคชัน ดังมีรายละเอียดต่อไปนี้:
                 </p>
 
                 <!-- Callout -->
                 <div class="bg-yoedo-50 border-l-4 border-yoedo-600 rounded-r-2xl p-4 sm:p-5 text-yoedo-900 my-6">
-                    <strong class="font-bold text-slate-900">หลักการสำคัญ (Hybrid AI &amp; Privacy by Design):</strong>
-                    การตรวจจับโรคใบทุเรียนหลักในกล้องแบบเรียลไทม์และการสแกนทั้งต้นทำงานแบบ <strong class="text-slate-900">ประมวลผลบนเครื่อง (On-Device Local AI)</strong> โดยไม่ต้องใช้อินเทอร์เน็ต
-                    สำหรับฟีเจอร์เสริม <strong class="text-slate-900">ผู้ช่วยวิเคราะห์เชิงลึก Cloud VLM (Beta) และแชทบอทถาม-ตอบ</strong> แอปพลิเคชันจะส่งภาพใบทุเรียนที่ย่อขนาดแล้วและข้อความคำถามผ่านการเข้ารหัส HTTPS ไปยังเซิร์ฟเวอร์ประมวลผล <span class="underline decoration-yoedo-600/60 underline-offset-4 font-medium">แบบชั่วคราวเท่านั้น และไม่มีการบันทึกภาพถ่ายหรือประวัติแชทถาวรบนฐานข้อมูลของเรา</span> ผู้ใช้งานสามารถปิดฟีเจอร์ Cloud VLM ในหน้าตั้งค่าได้ตลอดเวลาเพื่อใช้งานแบบออฟไลน์ 100%
+                    <strong class="font-bold text-slate-900">หลักการสำคัญ:</strong>
+                    แอปพลิเคชัน YOEDO ทำงานแบบประมวลผลบนเครื่อง (On-Device Local AI) โดยสมบูรณ์
+                    <span class="underline decoration-yoedo-600/60 underline-offset-4 font-medium">ไม่มีการเก็บรวบรวม บันทึก ส่งต่อ หรือเปิดเผยข้อมูลส่วนบุคคลหรือภาพถ่ายใด ๆ ของผู้ใช้งานสู่ภายนอก</span>
                 </div>
 
                 <section class="pt-2">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">1. ข้อมูลที่แอปพลิเคชันเข้าถึงและประมวลผล (Data Collection &amp; Processing)</h3>
-                    <p class="mb-2">แอปพลิเคชัน YOEDO ไม่บังคับให้สร้างบัญชีผู้ใช้ และไม่มีการเก็บข้อมูลระบุตัวตนส่วนบุคคล:</p>
+                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">1. ข้อมูลที่เราเก็บรวบรวม (Data Collection)</h3>
+                    <p class="mb-2">แอปพลิเคชัน YOEDO ถูกพัฒนาขึ้นภายใต้หลักการความเป็นส่วนตัวตั้งแต่การออกแบบ (Privacy by Design):</p>
                     <ul class="list-disc pl-6 space-y-2">
                         <li>
-                            <strong class="text-slate-800">ไม่มีการเก็บรวบรวมข้อมูลระบุตัวตนส่วนบุคคล (PII):</strong>
-                            เราไม่มีการขอหรือจัดเก็บชื่อ-นามสกุล, ที่อยู่, หมายเลขโทรศัพท์, บัญชีอีเมล, หรือรหัสระบุตัวตนของอุปกรณ์ (Device Identifiers / Advertising ID)
+                            <strong class="text-slate-800">ไม่มีการเก็บรวบรวมข้อมูลส่วนบุคคล:</strong>
+                            เราไม่มีการเก็บ รวบรวม จัดเก็บ ถ่ายโอน หรือเปิดเผยข้อมูลที่สามารถระบุตัวตนของผู้ใช้งาน (Personally Identifiable Information: PII)
+                            เช่น ชื่อ, ที่อยู่, หมายเลขโทรศัพท์, บัญชีอีเมล หรือข้อมูลระบุตัวตนของอุปกรณ์ (Device Identifiers)
                         </li>
                         <li>
-                            <strong class="text-slate-800">ไม่มีการติดตามพฤติกรรมหรือพิกัดผู้ใช้:</strong>
-                            แอปพลิเคชันไม่มีการติดตั้งโฆษณา, ไม่มีระบบติดตามพิกัดตำแหน่ง (GPS/Location), และไม่มีเครื่องมือติดตามพฤติกรรมเพื่อการตลาด (Ad/Tracking SDKs)
-                        </li>
-                        <li>
-                            <strong class="text-slate-800">ข้อมูลภาพใบทุเรียนและข้อความแชท (เฉพาะเมื่อเปิดใช้ฟีเจอร์ Cloud VLM Beta):</strong>
-                            เมื่อผู้ใช้งานเลือกรูปภาพจากแกลเลอรี หรือกดปุ่มถ่ายภาพเพื่อวิเคราะห์ละเอียดในหน้าวิเคราะห์ภาพ (Image Analysis) หรือใช้งานแชทบอทผู้ช่วย AI ระบบจะย่อขนาดภาพใบทุเรียน (ไม่เกิน 768 พิกเซล) และส่งพร้อมผลการตรวจจับเบื้องต้น ภาษาที่เลือก และข้อความคำถามที่ผู้ใช้พิมพ์ ไปประมวลผลชั่วคราวผ่านอินเทอร์เน็ตเพื่อให้คำแนะนำ
+                            <strong class="text-slate-800">ไม่มีการติดตามพฤติกรรมผู้ใช้:</strong>
+                            แอปพลิเคชันไม่มีระบบวิเคราะห์สถิติพฤติกรรมผู้ใช้ (Analytics SDKs), ไม่มีระบบระบุหรือติดตามตำแหน่งพิกัด (GPS/Location),
+                            และไม่มีการติดตั้งคุกกี้ (Cookies) หรือโค้ดโฆษณาจากบุคคลภายนอก
                         </li>
                     </ul>
                 </section>
 
                 <section class="pt-3">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">2. การขอสิทธิ์และการใช้งานกล้องและแกลเลอรี (Camera &amp; Photo Access)</h3>
+                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">2. การขอสิทธิ์และการใช้งานกล้องถ่ายรูป (Camera Permission)</h3>
                     <p class="mb-2">
-                        เพื่อให้แอปพลิเคชันสามารถตรวจวินิจฉัยโรคใบทุเรียนได้ แอปพลิเคชันขอสิทธิ์เข้าถึงกล้องถ่ายรูป
-                        (<code class="px-1.5 py-0.5 rounded bg-slate-100 text-yoedo-700 text-xs font-mono">android.permission.CAMERA</code>) และให้ผู้ใช้เลือกรูปภาพผ่านตัวเลือกรูปของระบบ Android:
+                        เพื่อให้แอปพลิเคชันสามารถตรวจวินิจฉัยโรคใบทุเรียนได้ แอปพลิเคชันมีความจำเป็นต้องขอสิทธิ์เข้าถึงกล้องถ่ายรูปของอุปกรณ์
+                        (<code class="px-1.5 py-0.5 rounded bg-slate-100 text-yoedo-700 text-xs font-mono">android.permission.CAMERA</code>):
                     </p>
                     <ul class="list-disc pl-6 space-y-2">
                         <li>
-                            <strong class="text-slate-800">การสแกนแบบเรียลไทม์และการสแกนทั้งต้น (On-Device 100%):</strong>
-                            สตรีมภาพวิดีโอจากกล้องในโหมดสแกนสด (Camera) และโหมดสแกนทั้งต้น (Tree Scan) จะถูกประมวลผลด้วยโมเดล LiteRT (YOLO26-OBB) บนชิปประมวลผลในสมาร์ตโฟนของผู้ใช้โดยตรง <strong class="text-slate-800">ไม่มีการอัปโหลดสตรีมวิดีโอออกนอกเครื่อง</strong>
+                            <strong class="text-slate-800">วัตถุประสงค์การใช้งาน:</strong>
+                            เข้าถึงกล้องเพื่อตรวจจับภาพเฟรมวิดีโอแบบเรียลไทม์ หรือรับภาพถ่ายใบพืชเพื่อนำมาวิเคราะห์โรคด้วยโมเดลปัญญาประดิษฐ์
                         </li>
                         <li>
-                            <strong class="text-slate-800">การวิเคราะห์ภาพนิ่งเชิงลึกและแชทบอท (Cloud VLM - Beta):</strong>
-                            เฉพาะภาพนิ่งที่ผู้ใช้งานเลือกจากแกลเลอรี หรือกดปุ่มถ่ายภาพเพื่อวิเคราะห์ละเอียดเท่านั้นที่จะถูกย่อขนาดและส่งผ่าน HTTPS ไปยัง API กลางของเรา (<code class="px-1.5 py-0.5 rounded bg-slate-100 text-yoedo-700 text-xs font-mono">yoedo.vercel.app</code>) เพื่อประมวลผลด้วยโมเดล VLM และส่งคำตอบกลับมายังเครื่องทันที
+                            <strong class="text-slate-800">การประมวลผลภายในเครื่อง (On-Device Local AI):</strong>
+                            ข้อมูลภาพทั้งหมดจะถูกส่งเข้าโมเดล LiteRT (TensorFlow Lite) เพื่อประมวลผลบนหน่วยประมวลผลของสมาร์ตโฟนของผู้ใช้งานโดยตรง
                         </li>
                         <li>
-                            <strong class="text-slate-800">การจัดเก็บข้อมูลภายในเครื่อง:</strong>
-                            ประวัติสถิติการสแกนทั้งต้น (ไฟล์ JSON), ค่าตั้งค่าแอป (ภาษา, ขนาดฟอนต์, สถานะเปิด-ปิด Cloud VLM), และไฟล์ภาพชั่วคราวจากการกดถ่ายวิเคราะห์ละเอียด จะถูกเก็บไว้เฉพาะในพื้นที่จัดเก็บส่วนตัวของแอปบนเครื่องผู้ใช้ (Private Internal Storage / Cache) เท่านั้น ผู้ใช้สามารถลบประวัติการสแกนได้ทุกเมื่อในเมนู <em>ตั้งค่า &gt; จัดการพื้นที่จัดเก็บ</em>
+                            <strong class="text-slate-800">ไม่มีการส่งออกหรืออัปโหลดข้อมูลภาพ:</strong>
+                            ภาพถ่าย วิดีโอ หรือสตรีมภาพจากกล้อง <strong class="text-slate-800">จะไม่ถูกบันทึก อัปโหลด หรือส่งไปยังเซิร์ฟเวอร์ภายนอก ระบบคลาวด์ หรือบุคคลที่สามใด ๆ ทั้งสิ้น</strong>
+                        </li>
+                        <li>
+                            <strong class="text-slate-800">การบันทึกประวัติภายในเครื่อง:</strong>
+                            หากผู้ใช้งานเลือกบันทึกผลการสแกนหรือสถิติโรค ข้อมูลดังกล่าวจะถูกจัดเก็บไว้ในหน่วยความจำเฉพาะของแอปพลิเคชันบนอุปกรณ์ (Private SharedPreferences) ของผู้ใช้งานเองเท่านั้น และไม่มีการสำรองออกนอกอุปกรณ์
                         </li>
                     </ul>
                 </section>
 
                 <section class="pt-3">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">3. การเชื่อมต่ออินเทอร์เน็ตและผู้ให้บริการบุคคลที่สาม (Internet &amp; Third-Party Services)</h3>
-                    <p class="mb-2">
-                        แอปพลิเคชันขอสิทธิ์การเข้าถึงอินเทอร์เน็ต (<code class="px-1.5 py-0.5 rounded bg-slate-100 text-yoedo-700 text-xs font-mono">android.permission.INTERNET</code>) เพื่อวัตถุประสงค์ต่อไปนี้:
-                    </p>
-                    <ul class="list-disc pl-6 space-y-2">
-                        <li>
-                            <strong class="text-slate-800">ฟีเจอร์ Cloud VLM (Beta) และแชทบอทเกษตรกร:</strong>
-                            แอปจะส่งคำขอที่เข้ารหัสผ่าน HTTPS ไปยัง Serverless API บนแพลตฟอร์ม <strong class="text-slate-800">Vercel</strong> (<code class="px-1.5 py-0.5 rounded bg-slate-100 text-yoedo-700 text-xs font-mono">yoedo.vercel.app</code>) ซึ่งทำหน้าที่ส่งต่อภาพที่ย่อขนาดและข้อความไปยัง <strong class="text-slate-800">Google Gemini API</strong> (บริการ AI ของ Google LLC) เพื่อวิเคราะห์ความรุนแรง แยกอาการกลุ่มอื่นๆ (Other) และตอบคำถามอ้างอิงเอกสารกรมวิชาการเกษตร/กรมส่งเสริมการเกษตร
-                        </li>
-                        <li>
-                            <strong class="text-slate-800">การไม่เก็บข้อมูลถาวรและการประมวลผลของบุคคลที่สาม:</strong>
-                            เซิร์ฟเวอร์ของ YOEDO <strong class="text-slate-800">ไม่มีฐานข้อมูลสำหรับจัดเก็บภาพถ่ายหรือบทสนทนาของผู้ใช้ถาวร</strong> โดยอาจมีบันทึกการทำงานทางเทคนิคชั่วคราว (เช่น หมายเลข IP เพื่อป้องกันการยิงคำขอเกินโควตา / Rate Limiting) บนโครงสร้างพื้นฐานของ Vercel และการประมวลผลคำขอผ่าน Google Gemini API (Free Tier) จะอยู่ภายใต้นโยบายความเป็นส่วนตัวและเงื่อนไขการให้บริการของ Google
-                        </li>
-                        <li>
-                            <strong class="text-slate-800">คำแนะนำเพื่อความปลอดภัยของผู้ใช้:</strong>
-                            กรุณาถ่ายหรืออัปโหลดเฉพาะภาพใบทุเรียน/พืชเท่านั้น <strong class="text-slate-800">หลีกเลี่ยงการส่งภาพที่ติดใบหน้าบุคคล เอกสารสำคัญ หรือการพิมพ์ข้อมูลส่วนบุคคลลงในช่องแชท</strong>
-                        </li>
-                        <li>
-                            <strong class="text-slate-800">ลิงก์ภายนอกและการโหลดทรัพยากร:</strong>
-                            ใช้สำหรับเปิดเอกสารวิชาการอ้างอิง (DOA/DOAE), เว็บไซต์สถาบัน (มหาวิทยาลัยบูรพา, โรงเรียนมหิดลวิทยานุสรณ์), GitHub, ระบบให้คะแนนแอป Google Play In-App Review และการดาวน์โหลดโลโก้สถาบันเพื่อแสดงในหน้าตั้งค่า
-                        </li>
-                    </ul>
-                </section>
-
-                <section class="pt-3">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">4. สิทธิและการควบคุมของผู้ใช้งาน (User Controls &amp; Offline Mode)</h3>
-                    <ul class="list-disc pl-6 space-y-2">
-                        <li>
-                            <strong class="text-slate-800">เลือกปิด Cloud VLM ได้ตลอดเวลา:</strong>
-                            ผู้ใช้งานสามารถปิดสวิตช์ <em>"ผู้ช่วยวิเคราะห์เชิงลึก (Cloud VLM)"</em> ในหน้า <strong>ตั้งค่า (Settings)</strong> ได้ทันที เมื่อปิดแล้ว แอปจะไม่ส่งภาพหรือข้อความใดๆ ออกสู่อินเทอร์เน็ต และยังคงใช้งานการตรวจจับโรคบนเครื่องได้ตามปกติ 100%
-                        </li>
-                        <li>
-                            <strong class="text-slate-800">ลบข้อมูลบนเครื่องได้ทันที:</strong>
-                            ผู้ใช้สามารถลบประวัติการสแกนทั้งหมดได้จากหน้าตั้งค่า หรือถอนการติดตั้งแอปพลิเคชันเพื่อลบข้อมูลในเครื่องทั้งหมด
-                        </li>
-                    </ul>
-                </section>
-
-                <section class="pt-3">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">5. ความปลอดภัยของข้อมูล (Data Security)</h3>
+                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">3. การเชื่อมต่อเครือข่ายอินเทอร์เน็ต (Internet Access)</h3>
                     <p>
-                        ข้อมูลที่ส่งผ่านอินเทอร์เน็ตสำหรับฟีเจอร์ Cloud VLM (Beta) ทั้งหมดได้รับการเข้ารหัสระหว่างการส่งผ่านด้วยโปรโตคอล <strong class="text-slate-800">HTTPS/TLS</strong>
-                        คีย์เชื่อมต่อ API ถูกจัดเก็บไว้เฉพาะบนเซิร์ฟเวอร์อย่างปลอดภัย (ไม่ฝังในตัวแอป) และข้อมูลที่จัดเก็บบนเครื่องทั้งหมดได้รับการคุ้มครองภายใต้ระบบ Sandbox ของระบบปฏิบัติการ Android
+                        แอปพลิเคชันมีสิทธิ์การเข้าถึงอินเทอร์เน็ต (<code class="px-1.5 py-0.5 rounded bg-slate-100 text-yoedo-700 text-xs font-mono">android.permission.INTERNET</code>)
+                        สำหรับกรณีที่ผู้ใช้งานเลือกแตะเปิดลิงก์ภายนอกผ่านเว็บเบราว์เซอร์ของระบบ เช่น การเปิดอ่านเอกสารวิชาการอ้างอิงจากกรมวิชาการเกษตร/กรมส่งเสริมการเกษตร
+                        หรือการเข้าสู่เว็บไซต์สถาบันการศึกษา (มหาวิทยาลัยบูรพา, โรงเรียนมหิดลวิทยานุสรณ์) โดยตัวแอปพลิเคชันไม่มีการส่งข้อมูลการใช้งานใด ๆ ผ่านอินเทอร์เน็ต
                     </p>
                 </section>
 
                 <section class="pt-3">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">6. นโยบายคุ้มครองความเป็นส่วนตัวของเด็ก (Children's Privacy)</h3>
+                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">4. ความปลอดภัยของข้อมูล (Data Security)</h3>
                     <p>
-                        แอปพลิเคชันนี้ไม่ได้มุ่งเป้าไปยังเด็กที่มีอายุต่ำกว่า 13 ปี และไม่มีการเก็บรวบรวมข้อมูลส่วนบุคคลจากเด็กโดยเจตนา
-                        หากท่านเป็นบิดามารดาหรือผู้ปกครองและพบว่าบุตรหลานได้ส่งข้อมูลส่วนบุคคลผ่านบริการของเรา โปรดติดต่อเราเพื่อดำเนินการตรวจสอบต่อไป
+                        เนื่องจากแอปพลิเคชันไม่มีการจัดเก็บหรือส่งผ่านข้อมูลส่วนบุคคลของผู้ใช้ไปยังเครือข่ายอินเทอร์เน็ต
+                        ข้อมูลการใช้งานทั้งหมดจึงได้รับการคุ้มครองภายใต้ระบบรักษาความปลอดภัยระดับ Sandbox ของระบบปฏิบัติการ Android บนอุปกรณ์ของผู้ใช้งานเอง
                     </p>
                 </section>
 
                 <section class="pt-3">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">7. การเปลี่ยนแปลงนโยบายความเป็นส่วนตัว (Changes to Privacy Policy)</h3>
+                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">5. นโยบายคุ้มครองความเป็นส่วนตัวของเด็ก (Children's Privacy)</h3>
                     <p>
-                        เราอาจปรับปรุงหรือแก้ไขนโยบายความเป็นส่วนตัวนี้เป็นครั้งคราว เพื่อให้สอดคล้องกับการพัฒนาฟีเจอร์ใหม่ๆ (เช่น การพัฒนาฟีเจอร์ Cloud VLM) และข้อกำหนดทางกฎหมาย
+                        แอปพลิเคชันนี้ไม่ได้มุ่งเป้าไปยังเด็กที่มีอายุต่ำกว่า 13 ปี และไม่มีการเก็บรวบรวมข้อมูลส่วนบุคคลจากเด็ก
+                        หากท่านเป็นบิดามารดาหรือผู้ปกครองและพบว่าบุตรหลานได้ให้ข้อมูลแก่เรา โปรดติดต่อเราเพื่อดำเนินการตรวจสอบต่อไป
+                    </p>
+                </section>
+
+                <section class="pt-3">
+                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">6. การเปลี่ยนแปลงนโยบายความเป็นส่วนตัว (Changes to Privacy Policy)</h3>
+                    <p>
+                        เราอาจปรับปรุงหรือแก้ไขนโยบายความเป็นส่วนตัวนี้เป็นครั้งคราว เพื่อให้สอดคล้องกับการพัฒนาแอปพลิเคชันและข้อกำหนดทางกฎหมาย
                         โดยการเปลี่ยนแปลงจะมีผลบังคับใช้ทันทีเมื่อเผยแพร่บนหน้านี้
                     </p>
                 </section>
 
                 <section class="pt-3">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">8. ช่องทางการติดต่อ (Contact Us)</h3>
+                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">7. ช่องทางการติดต่อ (Contact Us)</h3>
                     <p class="mb-2">หากท่านมีข้อสงสัย ข้อเสนอแนะ หรือข้อร้องเรียนเกี่ยวกับนโยบายความเป็นส่วนตัวนี้ สามารถติดต่อทีมผู้พัฒนาได้ที่:</p>
                     <ul class="list-disc pl-6 space-y-1.5">
                         <li>
@@ -424,124 +396,94 @@
                 <p>
                     Thank you for choosing <strong class="text-slate-800">YOEDO (You Only Eat Durian Once)</strong> ("we", "us", or "our").
                     We are dedicated to protecting your privacy and personal data in strict compliance with applicable data protection regulations,
-                    including Thailand's Personal Data Protection Act (PDPA) and Google Play User Data Policies.
+                    including the Personal Data Protection Act (PDPA) and Google Play User Data Policies.
                 </p>
                 <p>
-                    This Privacy Policy explains how the YOEDO application accesses, processes, transiently transmits, and protects your data:
+                    This Privacy Policy outlines our standards and practices concerning data access, processing, and protection within the YOEDO application:
                 </p>
 
                 <!-- Callout -->
                 <div class="bg-yoedo-50 border-l-4 border-yoedo-600 rounded-r-2xl p-4 sm:p-5 text-yoedo-900 my-6">
-                    <strong class="font-bold text-slate-900">Key Principle (Hybrid AI &amp; Privacy by Design):</strong>
-                    Core real-time durian leaf disease detection and whole-tree scanning run <strong class="text-slate-900">100% locally on your device (On-Device AI)</strong> without requiring an internet connection.
-                    For the optional <strong class="text-slate-900">Cloud VLM Deep Assistant (Beta) &amp; Farmer Chatbot</strong> feature, resized still leaf photos and chat questions are transmitted over encrypted HTTPS <span class="underline decoration-yoedo-600/60 underline-offset-4 font-medium">solely for real-time processing; YOEDO does not permanently store your photos or chat logs on our servers.</span> You can disable Cloud VLM anytime in Settings to operate 100% offline.
+                    <strong class="font-bold text-slate-900">Key Principle:</strong>
+                    YOEDO operates entirely via local, on-device artificial intelligence inference.
+                    <span class="underline decoration-yoedo-600/60 underline-offset-4 font-medium">We do not collect, store, transmit, or share any personal data or images to external servers or third parties.</span>
                 </div>
 
                 <section class="pt-2">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">1. Information We Access &amp; Process</h3>
-                    <p class="mb-2">YOEDO requires no user account and is engineered to minimize data handling:</p>
+                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">1. Information We Collect</h3>
+                    <p class="mb-2">YOEDO is engineered following strict "Privacy by Design" architecture:</p>
                     <ul class="list-disc pl-6 space-y-2">
                         <li>
-                            <strong class="text-slate-800">No Personal Identifiers Collected (PII):</strong>
-                            We do not collect, store, or request Personally Identifiable Information such as your name, email address, phone number, physical address, or advertising/device IDs.
+                            <strong class="text-slate-800">No Personal Data Collected:</strong>
+                            We do not collect, harvest, store, transmit, or disclose any Personally Identifiable Information (PII),
+                            such as full name, contact information, email address, physical address, or unique device identifiers.
                         </li>
                         <li>
-                            <strong class="text-slate-800">No Advertising, GPS, or Behavioral Tracking:</strong>
-                            The application does not contain third-party ad networks, behavioral analytics SDKs, or geographic location (GPS) tracking.
-                        </li>
-                        <li>
-                            <strong class="text-slate-800">Leaf Photos &amp; Chat Messages (Only When Cloud VLM Beta Is Enabled):</strong>
-                            When you analyze a still photo from your gallery, tap capture for deep analysis, or send a question in the AI Agronomist Chatbot, the app resizes the leaf image on-device (max 768px JPEG) and transmits it together with on-device detection labels, selected language, and your chat message to generate severity assessment and agricultural guidance.
+                            <strong class="text-slate-800">No Analytics or Tracking:</strong>
+                            The application does not incorporate third-party tracking frameworks, behavioral analytics SDKs, advertising networks, or geographic location (GPS) services.
                         </li>
                     </ul>
                 </section>
 
                 <section class="pt-3">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">2. Camera Permission, Photos &amp; Local Processing</h3>
+                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">2. Camera Permission &amp; On-Device Processing</h3>
                     <p class="mb-2">
-                        To diagnose durian leaf diseases, the application requests camera access
-                        (<code class="px-1.5 py-0.5 rounded bg-slate-100 text-yoedo-700 text-xs font-mono">android.permission.CAMERA</code>) and uses the Android system photo picker for gallery images:
+                        To enable durian leaf disease diagnosis, the application requires access to the device's camera
+                        (<code class="px-1.5 py-0.5 rounded bg-slate-100 text-yoedo-700 text-xs font-mono">android.permission.CAMERA</code>):
                     </p>
                     <ul class="list-disc pl-6 space-y-2">
                         <li>
-                            <strong class="text-slate-800">Real-Time Camera &amp; Whole-Tree Scan (100% On-Device):</strong>
-                            Live camera viewfinder frames in Camera mode and Tree Scan mode are processed exclusively on your device's processor via LiteRT (YOLO26-OBB). <strong class="text-slate-800">Live video streams are never uploaded.</strong>
+                            <strong class="text-slate-800">Purpose of Access:</strong>
+                            Used strictly to capture real-time viewfinder frames or leaf photographs for disease identification.
                         </li>
                         <li>
-                            <strong class="text-slate-800">Deep Still-Image Analysis &amp; Chatbot (Optional Cloud VLM Beta):</strong>
-                            Only still images you explicitly select from your gallery or capture for deep analysis are resized and sent over HTTPS to our serverless proxy (<code class="px-1.5 py-0.5 rounded bg-slate-100 text-yoedo-700 text-xs font-mono">yoedo.vercel.app</code>) for AI analysis when Cloud VLM is enabled.
+                            <strong class="text-slate-800">Local On-Device AI Inference:</strong>
+                            All computer vision processing and neural network inference (via LiteRT / TensorFlow Lite) occur locally on your device's internal processor.
                         </li>
                         <li>
-                            <strong class="text-slate-800">Local Device Storage:</strong>
-                            Saved tree scan statistics (JSON files), app preferences (language, font size, Cloud VLM toggle), and temporary captured frames remain strictly inside the app's sandboxed storage/cache on your device. You can clear saved scan history anytime under <em>Settings &gt; Manage Storage</em>.
+                            <strong class="text-slate-800">Zero External Data Transmission:</strong>
+                            Neither camera frames, still photos, nor diagnosis results are ever uploaded to remote servers, cloud databases, or third parties.
+                        </li>
+                        <li>
+                            <strong class="text-slate-800">Local Storage:</strong>
+                            If you choose to save scan logs or disease statistics, these records remain stored strictly within the app's sandboxed local storage on your device and are never synchronized off-device.
                         </li>
                     </ul>
                 </section>
 
                 <section class="pt-3">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">3. Internet Connectivity &amp; Third-Party AI Services</h3>
-                    <p class="mb-2">
-                        The application requests internet permission (<code class="px-1.5 py-0.5 rounded bg-slate-100 text-yoedo-700 text-xs font-mono">android.permission.INTERNET</code>) for the following purposes:
-                    </p>
-                    <ul class="list-disc pl-6 space-y-2">
-                        <li>
-                            <strong class="text-slate-800">Cloud VLM (Beta) &amp; Farmer Chatbot:</strong>
-                            Encrypted HTTPS requests are sent to our serverless API hosted on <strong class="text-slate-800">Vercel</strong> (<code class="px-1.5 py-0.5 rounded bg-slate-100 text-yoedo-700 text-xs font-mono">yoedo.vercel.app</code>), which forwards the resized leaf image and prompt to the <strong class="text-slate-800">Google Gemini API</strong> (provided by Google LLC) to estimate disease severity, clarify "Other" abnormalities, and answer questions grounded in Thailand DOA/DOAE guidelines.
-                        </li>
-                        <li>
-                            <strong class="text-slate-800">Transient Processing &amp; Third-Party Policies:</strong>
-                            YOEDO operates <strong class="text-slate-800">no external database to permanently retain your leaf photos or chat history</strong>. Standard temporary operational metadata (such as IP address for abuse prevention/rate limiting) may be processed by Vercel infrastructure, and requests processed via Google Gemini API (Free Tier) are subject to Google's API Terms of Service and Privacy Policy.
-                        </li>
-                        <li>
-                            <strong class="text-slate-800">User Privacy Tip:</strong>
-                            Please upload only plant/leaf photos and <strong class="text-slate-800">avoid capturing human faces, personal documents, or typing sensitive personal information into the AI chat</strong>.
-                        </li>
-                        <li>
-                            <strong class="text-slate-800">External Links &amp; Resources:</strong>
-                            Used when you choose to open reference documents (DOA/DOAE), academic links (Burapha University, Mahidol Wittayanusorn School), GitHub, Google Play In-App Review, or load the institution logo in Settings.
-                        </li>
-                    </ul>
-                </section>
-
-                <section class="pt-3">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">4. Your Controls &amp; Offline Mode</h3>
-                    <ul class="list-disc pl-6 space-y-2">
-                        <li>
-                            <strong class="text-slate-800">Opt Out of Cloud VLM Anytime:</strong>
-                            You can toggle off <em>"Cloud VLM Deep Assistant"</em> in <strong>Settings</strong> at any time. When disabled, the app transmits zero images or text over the internet and continues operating 100% offline with on-device YOLO26-OBB.
-                        </li>
-                        <li>
-                            <strong class="text-slate-800">Data Deletion:</strong>
-                            Because YOEDO does not retain your images or chats on our servers, clearing storage in Settings or uninstalling the app removes all local records from your device.
-                        </li>
-                    </ul>
-                </section>
-
-                <section class="pt-3">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">5. Data Security</h3>
+                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">3. Internet Connectivity</h3>
                     <p>
-                        All network communications for Cloud VLM (Beta) are encrypted in transit via <strong class="text-slate-800">HTTPS/TLS</strong>.
-                        API credentials are secured exclusively on the server side and never embedded in the mobile app. All local data remains protected within the Android OS application sandbox.
+                        The application requests network access (<code class="px-1.5 py-0.5 rounded bg-slate-100 text-yoedo-700 text-xs font-mono">android.permission.INTERNET</code>)
+                        solely to allow users to open external web links in their system browser (e.g., official agricultural publications or academic institution links such as Burapha University and Mahidol Wittayanusorn School).
+                        The application does not transmit any user telemetry or analytics over the internet.
                     </p>
                 </section>
 
                 <section class="pt-3">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">6. Children's Privacy</h3>
+                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">4. Data Security</h3>
+                    <p>
+                        Because no personal data or images are collected or transmitted across networks, your data remains secured within the sandbox boundaries enforced by the Android operating system.
+                    </p>
+                </section>
+
+                <section class="pt-3">
+                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">5. Children's Privacy</h3>
                     <p>
                         Our application is not directed at children under the age of 13. We do not knowingly solicit or collect personal information from children.
                     </p>
                 </section>
 
                 <section class="pt-3">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">7. Changes to This Privacy Policy</h3>
+                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">6. Changes to This Privacy Policy</h3>
                     <p>
-                        We may revise this Privacy Policy periodically to reflect new features (such as Cloud VLM updates) or regulatory compliance requirements.
-                        Any revisions become effective immediately upon publication on this page.
+                        We may revise this Privacy Policy periodically to reflect technological updates or regulatory compliance requirements.
+                        Any revisions will become effective immediately upon publication on this page.
                     </p>
                 </section>
 
                 <section class="pt-3">
-                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">8. Contact Us</h3>
+                    <h3 class="text-lg font-bold text-yoedo-800 mb-2">7. Contact Us</h3>
                     <p class="mb-2">If you have any questions, suggestions, or concerns regarding this Privacy Policy, please contact our development team at:</p>
                     <ul class="list-disc pl-6 space-y-1.5">
                         <li>
@@ -607,7 +549,7 @@
                 navPrivacyFull: 'นโยบายความเป็นส่วนตัว',
                 heroTitle: 'นโยบายความเป็นส่วนตัว',
                 heroAppPrefix: 'แอปพลิเคชัน',
-                effectiveDate: 'วันที่มีผลบังคับใช้ (Effective Date): 3 ธันวาคม 2569 / December 3, 2026',
+                effectiveDate: 'วันที่มีผลบังคับใช้ (Effective Date): 2 พฤศจิกายน 2569 / November 2, 2026',
                 backHome: 'กลับไปหน้าแนะนำแอป YOEDO'
             },
             en: {
@@ -622,7 +564,7 @@
                 navPrivacyFull: 'Privacy Policy',
                 heroTitle: 'Privacy Policy',
                 heroAppPrefix: 'Application:',
-                effectiveDate: 'Effective Date: December 3, 2026',
+                effectiveDate: 'Effective Date: November 2, 2026',
                 backHome: 'Back to YOEDO Home'
             }
         };
@@ -751,3 +693,4 @@
 </body>
 
 </html>
+
